@@ -1,0 +1,7 @@
+{
+  "source_url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json",
+  "download_date": "2026-10-22",
+  "attack_version": "20.0",
+  "collection_name": "Enterprise ATT&CK",
+  "num_objects": 26690
+}
