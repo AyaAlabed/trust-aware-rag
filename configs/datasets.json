@@ -1,0 +1,14 @@
+{
+  "annoctr": {
+    "url": "https://github.com/boschresearch/anno-ctr-lrec-coling-2024",
+    "commit": "d510b6949e1938d47c93a43eedd562dc538439dc",
+    "download_date": "2026-10-22",
+    "license": "CC-BY-SA 4.0"
+  },
+  "tram": {
+    "url": "https://github.com/center-for-threat-informed-defense/tram",
+    "commit": "f29793d8d665f7f552898696e00065ef24a29a20",
+    "download_date": "2026-10-22",
+    "license": "Apache-2.0"
+  }
+}
