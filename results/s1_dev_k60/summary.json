@@ -1,16 +1,18 @@
 {
   "files": [
-    "results/s1_dev_k60/results_run0.jsonl"
+    "results/s1_dev_k60/results_run0.jsonl",
+    "results/s1_dev_k60/results_run1.jsonl",
+    "results/s1_dev_k60/results_run2.jsonl"
   ],
   "n_reports": 16,
-  "n_runs": 1,
+  "n_runs": 3,
   "macro": {
-    "exact_p": 0.23986473595848595,
-    "exact_r": 0.22830199314574312,
-    "exact_f1": 0.22898600018617432,
-    "parent_p": 0.4695436507936508,
-    "parent_r": 0.45052647005772006,
-    "parent_f1": 0.4457236842105263,
-    "cand_recall": 0.66569715007215
+    "exact_p": 0.2550653917841418,
+    "exact_r": 0.27950148809523806,
+    "exact_f1": 0.2510811199428653,
+    "parent_p": 0.45728339947089947,
+    "parent_r": 0.4775196158008659,
+    "parent_f1": 0.44376181724478936,
+    "cand_recall": 0.6656971500721501
   }
 }

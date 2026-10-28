@@ -1,0 +1,16 @@
+{
+  "files": [
+    "results/standard_rag_smoke/results_run0.jsonl"
+  ],
+  "n_reports": 2,
+  "n_runs": 1,
+  "macro": {
+    "exact_p": 0.08333333333333333,
+    "exact_r": 0.1,
+    "exact_f1": 0.0909090909090909,
+    "parent_p": 0.08333333333333333,
+    "parent_r": 0.1,
+    "parent_f1": 0.0909090909090909,
+    "cand_recall": 0.3
+  }
+}
