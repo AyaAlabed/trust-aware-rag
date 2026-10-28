@@ -32,23 +32,32 @@ def call_llm(system, user, model, max_tokens, run_idx, log_path, tag):
     cache_file = CACHE_DIR / f"{key}.json"
     if cache_file.exists():
         rec = json.loads(cache_file.read_text())
-        rec["cached"] = True
-        return rec
+        if rec.get("stop_reason") != "max_tokens":   # cut-off answers are redone
+            rec["cached"] = True
+            return rec
 
     start = time.time()
-    resp = None
-    for attempt in range(5):
-        try:
-            resp = _get_client().messages.create(
-                model=model, max_tokens=max_tokens, system=system,
-                messages=[{"role": "user", "content": user}],
-            )
-            break
-        except anthropic.APIError as e:
-            status = getattr(e, "status_code", None)
-            if status not in (None, 429, 500, 502, 503, 529) or attempt == 4:
-                raise
-            time.sleep(2 ** attempt * 2)
+    limit = max_tokens
+    retried = False
+    while True:
+        resp = None
+        for attempt in range(5):
+            try:
+                resp = _get_client().messages.create(
+                    model=model, max_tokens=limit, system=system,
+                    messages=[{"role": "user", "content": user}],
+                )
+                break
+            except anthropic.APIError as e:
+                status = getattr(e, "status_code", None)
+                if status not in (None, 429, 500, 502, 503, 529) or attempt == 4:
+                    raise
+                time.sleep(2 ** attempt * 2)
+        if resp.stop_reason == "max_tokens" and limit < 16000:
+            limit = min(limit * 2, 16000)   # answer was cut off: retry with a larger limit
+            retried = True
+            continue
+        break
 
     rec = {
         "text": "".join(b.text for b in resp.content if b.type == "text"),
@@ -60,6 +69,8 @@ def call_llm(system, user, model, max_tokens, run_idx, log_path, tag):
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "sdk_version": anthropic.__version__,
         "cache_key": key,
+        "output_limit_used": limit,
+        "retried_after_cutoff": retried,
         "tag": tag,
         "run_idx": run_idx,
         "cached": False,
