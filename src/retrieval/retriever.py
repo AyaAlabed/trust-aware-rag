@@ -35,12 +35,33 @@ def short_desc(desc, limit=300):
     return cut[:end + 1] if end > 80 else cut.rstrip()
 
 
+def era_ids(truth_path="data/processed/annoctr_truth.json",
+            entity_path="data/raw/anno-ctr/AnnoCTR/entities/mitre_entity.jsonl"):
+    """IDs of the ATT&CK techniques that existed when AnnoCTR was annotated, plus the
+    successors of IDs that were renamed (taken from the label-reconciliation policy)."""
+    marker = "/techniques/"
+    ids = set()
+    for line in (ROOT / entity_path).read_text().splitlines():
+        if not line.strip():
+            continue
+        idx = json.loads(line).get("idx", "")
+        if marker in idx:
+            ids.add(idx.split(marker)[1].replace("/", "."))
+    policy = json.loads((ROOT / truth_path).read_text())["policy"]
+    ids |= set(policy["map"].values())
+    return ids
+
+
 class Retriever:
-    def __init__(self):
+    def __init__(self, allowed_ids=None):
         meta = json.loads((ROOT / "configs/retrieval_index.json").read_text())
         self.model_name = meta["model"]
         self.techs = json.loads((ROOT / "data/processed/techniques.json").read_text())
         self.emb = np.load(ROOT / "data/processed/technique_embeddings.npy")
+        if allowed_ids is not None:
+            keep = [j for j, t in enumerate(self.techs) if t["id"] in allowed_ids]
+            self.techs = [self.techs[j] for j in keep]
+            self.emb = self.emb[keep]
         self.model = SentenceTransformer(self.model_name)
         self.groups = {}
         for j, t in enumerate(self.techs):

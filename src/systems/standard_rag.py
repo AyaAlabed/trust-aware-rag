@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from retrieval.retriever import Retriever, clean_text  # noqa: E402
+from retrieval.retriever import Retriever, clean_text, era_ids  # noqa: E402
 from systems.llm_client import call_llm  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -120,6 +120,8 @@ def main():
     ap.add_argument("--run", type=int, default=0)
     ap.add_argument("--k", type=int, default=None)
     ap.add_argument("--mode", default="parents", choices=["parents", "entries"])
+    ap.add_argument("--era", default="none", choices=["none", "annoctr"],
+                    help="annoctr = only ATT&CK techniques that existed when AnnoCTR was annotated")
     ap.add_argument("--dry-run", action="store_true",
                     help="no API calls: show candidate recall and prompt size only")
     ap.add_argument("--model", default="claude-haiku-5-5")
@@ -138,7 +140,7 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     log_path = out_dir / "calls.jsonl"
 
-    retr = Retriever()
+    retr = Retriever(allowed_ids=era_ids() if a.era == "annoctr" else None)
     rows = []
     if a.dry_run:
         recs, toks = [], []
@@ -159,6 +161,7 @@ def main():
         raw = (ROOT / f"data/raw/anno-ctr/AnnoCTR/text/{a.split}/{d}.txt").read_text(errors="ignore")
         r = run_report(retr, d, raw, a.run, a.k, a.model, log_path, mode=a.mode)
         r["gold"] = gold[d]
+        r["era"] = a.era
         pred = [m["technique_id"] for m in r["mappings"]]
         r["parent_p"], r["parent_r"], r["parent_f1"] = parent_prf(pred, gold[d])
         rows.append(r)
