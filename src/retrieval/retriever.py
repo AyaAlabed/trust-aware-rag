@@ -42,6 +42,30 @@ class Retriever:
         self.techs = json.loads((ROOT / "data/processed/techniques.json").read_text())
         self.emb = np.load(ROOT / "data/processed/technique_embeddings.npy")
         self.model = SentenceTransformer(self.model_name)
+        self.groups = {}
+        for j, t in enumerate(self.techs):
+            self.groups.setdefault(t["id"].split(".")[0], []).append(j)
+
+    def candidates_parents(self, report_text, k=60):
+        """Top-k PARENT techniques (ranked by the best match among the parent and
+        its sub-techniques), each listed with its sub-technique names."""
+        chunks = chunks_of(report_text)
+        ce = self.model.encode(chunks, batch_size=32, normalize_embeddings=True,
+                               show_progress_bar=False)
+        best = (ce @ self.emb.T).max(axis=0)
+        pscore = {p: float(max(best[j] for j in js)) for p, js in self.groups.items()}
+        out = []
+        for p in sorted(pscore, key=pscore.get, reverse=True)[:k]:
+            js = self.groups[p]
+            head = next((self.techs[j] for j in js if "." not in self.techs[j]["id"]),
+                        self.techs[js[0]])
+            subs = sorted(({"id": self.techs[j]["id"], "name": self.techs[j]["name"]}
+                           for j in js if "." in self.techs[j]["id"]),
+                          key=lambda s: s["id"])
+            out.append({"id": p, "name": head["name"],
+                        "description": short_desc(head["description"]),
+                        "subs": subs, "score": round(pscore[p], 4)})
+        return out
 
     def candidates(self, report_text, k=40):
         """Top-k ATT&CK entries, ranked by their best-matching report chunk."""

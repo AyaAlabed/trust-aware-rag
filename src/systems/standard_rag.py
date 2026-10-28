@@ -15,7 +15,7 @@ MAX_CHARS = 80000
 # Shared prompt core: all three systems will use this same wording.
 SYSTEM_PROMPT = """You are a cyber threat intelligence analyst who maps threat reports to MITRE ATT&CK (Enterprise) techniques.
 Rules:
-- Choose ONLY from the candidate techniques provided.
+- Choose ONLY from the candidate techniques provided. Each candidate may list its sub-techniques after it; use a sub-technique ID only if the report supports that specific sub-technique, otherwise use the technique ID.
 - Only include techniques that the report supports.
 - For each technique you choose, give one verbatim quote (copied exactly from the report) that supports it.
 - confidence is a number from 0 to 1.
@@ -25,7 +25,12 @@ Rules:
 
 
 def build_user_prompt(report_text, candidates):
-    lines = [f"{c['id']} | {c['name']}: {c['description']}" for c in candidates]
+    lines = []
+    for c in candidates:
+        line = f"{c['id']} | {c['name']}: {c['description']}"
+        if c.get("subs"):
+            line += " | Sub-techniques: " + "; ".join(f"{s['id']} {s['name']}" for s in c["subs"])
+        lines.append(line)
     return ("CANDIDATE TECHNIQUES:\n" + "\n".join(lines) +
             "\n\nREPORT:\n" + report_text)
 
@@ -69,18 +74,29 @@ def check_mappings(mappings, report_text, candidate_ids):
     return mappings
 
 
-def run_report(retriever, doc_id, raw_text, run_idx, k, model, log_path, max_tokens=4000):
+def get_candidates(retriever, text, k, mode):
+    return (retriever.candidates_parents(text, k=k) if mode == "parents"
+            else retriever.candidates(text, k=k))
+
+
+def all_ids(cands):
+    return [i for c in cands for i in [c["id"]] + [s["id"] for s in c.get("subs", [])]]
+
+
+def run_report(retriever, doc_id, raw_text, run_idx, k, model, log_path, max_tokens=4000,
+               mode="entries"):
     text = clean_text(raw_text)
     truncated = len(text) > MAX_CHARS
     text = text[:MAX_CHARS]
-    cands = retriever.candidates(text, k=k)
+    cands = get_candidates(retriever, text, k, mode)
+    ids = all_ids(cands)
     rec = call_llm(SYSTEM_PROMPT, build_user_prompt(text, cands), model,
                    max_tokens, run_idx, log_path, tag=f"standard_rag|{doc_id}")
     mappings, ok = parse_output(rec["text"])
-    mappings = check_mappings(mappings, text, {c["id"] for c in cands})
-    return {"system": "standard_rag", "doc": doc_id, "run_idx": run_idx, "k": k,
+    mappings = check_mappings(mappings, text, set(ids))
+    return {"system": "standard_rag", "doc": doc_id, "run_idx": run_idx, "k": k, "mode": mode,
             "model": model, "model_returned": rec["model_returned"],
-            "candidates": [c["id"] for c in cands], "mappings": mappings,
+            "candidates": ids, "mappings": mappings,
             "parse_ok": ok, "truncated": truncated, "stop_reason": rec["stop_reason"],
             "input_tokens": rec["input_tokens"], "output_tokens": rec["output_tokens"],
             "cached": rec["cached"]}
@@ -102,11 +118,15 @@ def main():
     ap.add_argument("--split", default="dev", choices=["train", "dev", "test"])
     ap.add_argument("--n", type=int, default=2)
     ap.add_argument("--run", type=int, default=0)
-    ap.add_argument("--k", type=int, default=40)
+    ap.add_argument("--k", type=int, default=None)
+    ap.add_argument("--mode", default="parents", choices=["parents", "entries"])
+    ap.add_argument("--dry-run", action="store_true",
+                    help="no API calls: show candidate recall and prompt size only")
     ap.add_argument("--model", default="claude-haiku-5-5")
     ap.add_argument("--out", default="results/standard_rag_smoke")
     ap.add_argument("--allow-test", action="store_true")
     a = ap.parse_args()
+    a.k = a.k or (60 if a.mode == "parents" else 40)
     if a.split == "test" and not a.allow_test:
         sys.exit("The test split is locked. Tune on train/dev only. "
                  "Use --allow-test only for the final frozen run.")
@@ -120,9 +140,24 @@ def main():
 
     retr = Retriever()
     rows = []
+    if a.dry_run:
+        recs, toks = [], []
+        for d in docs:
+            raw = (ROOT / f"data/raw/anno-ctr/AnnoCTR/text/{a.split}/{d}.txt").read_text(errors="ignore")
+            text = clean_text(raw)[:MAX_CHARS]
+            cands = get_candidates(retr, text, a.k, a.mode)
+            gp = {g.split(".")[0] for g in gold[d]}
+            rc = len(gp & {i.split(".")[0] for i in all_ids(cands)}) / len(gp)
+            approx = (len(SYSTEM_PROMPT) + len(build_user_prompt(text, cands))) // 4
+            recs.append(rc)
+            toks.append(approx)
+            print(f"{d[:45]:45} | gold {len(gp):2} | candidate recall {rc:.2f} | ~{approx} input tokens")
+        print(f"\nmode={a.mode} k={a.k} | mean candidate recall {sum(recs)/len(recs):.3f} | "
+              f"mean ~input tokens {sum(toks)//len(toks)} | NO API CALLS MADE")
+        return
     for d in docs:
         raw = (ROOT / f"data/raw/anno-ctr/AnnoCTR/text/{a.split}/{d}.txt").read_text(errors="ignore")
-        r = run_report(retr, d, raw, a.run, a.k, a.model, log_path)
+        r = run_report(retr, d, raw, a.run, a.k, a.model, log_path, mode=a.mode)
         r["gold"] = gold[d]
         pred = [m["technique_id"] for m in r["mappings"]]
         r["parent_p"], r["parent_r"], r["parent_f1"] = parent_prf(pred, gold[d])
