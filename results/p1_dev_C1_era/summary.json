@@ -1,0 +1,18 @@
+{
+  "files": [
+    "results/p1_dev_C1_era/results_run0.jsonl",
+    "results/p1_dev_C1_era/results_run1.jsonl",
+    "results/p1_dev_C1_era/results_run2.jsonl"
+  ],
+  "n_reports": 16,
+  "n_runs": 3,
+  "macro": {
+    "exact_p": 0.36254580114874235,
+    "exact_r": 0.29985870610870613,
+    "exact_f1": 0.31822247761131695,
+    "parent_p": 0.5866717483904984,
+    "parent_r": 0.4815934644059644,
+    "parent_f1": 0.5157724185116315,
+    "cand_recall": 0.6984623015873015
+  }
+}

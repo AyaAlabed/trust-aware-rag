@@ -6,3 +6,4 @@ __pycache__/
 data/raw/
 results/cache/
 data/processed/evidence.jsonl
+data/processed/evidence_embeddings.npy
