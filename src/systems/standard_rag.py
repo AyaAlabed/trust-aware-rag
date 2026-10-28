@@ -1,5 +1,6 @@
 """System 1: Standard RAG.  report -> retrieval -> LLM -> ATT&CK mapping."""
 import argparse
+from difflib import SequenceMatcher
 import json
 import re
 import sys
@@ -60,8 +61,33 @@ def parse_output(text):
     return out, True
 
 
-def _norm(s):
+_TYPO = {0x2019: "'", 0x2018: "'", 0x201C: '"', 0x201D: '"', 0x2013: "-", 0x2014: "-",
+         ord("*"): None, ord("`"): None}
+
+
+def _norm_old(s):
     return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def _norm(s):
+    """Ignore whitespace, case, curly quotes, dashes and markdown emphasis marks."""
+    return _norm_old(s.translate(_TYPO))
+
+
+def quote_match(quote, report_norm):
+    """Share of the quote's characters found in the best-matching passage of the report
+    (0 to 1). Used for quotes that are not an exact copy."""
+    q = _norm(quote)
+    if not q:
+        return 0.0
+    sm = SequenceMatcher(None, report_norm, q, autojunk=False)
+    m = sm.find_longest_match(0, len(report_norm), 0, len(q))
+    if m.size < 12:
+        return 0.0
+    start = max(0, m.a - m.b - 20)
+    end = max(start, m.a - m.b + len(q) + 20)
+    sm2 = SequenceMatcher(None, report_norm[start:end], q, autojunk=False)
+    return round(min(1.0, sum(b.size for b in sm2.get_matching_blocks()) / len(q)), 3)
 
 
 def check_mappings(mappings, report_text, candidate_ids):
@@ -71,6 +97,7 @@ def check_mappings(mappings, report_text, candidate_ids):
         m["in_candidates"] = m["technique_id"] in candidate_ids
         q = _norm(m["evidence_quote"])
         m["quote_in_report"] = bool(q) and q in rt
+        m["quote_match"] = 1.0 if m["quote_in_report"] else quote_match(m["evidence_quote"], rt)
     return mappings
 
 
