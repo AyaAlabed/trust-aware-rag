@@ -1,10 +1,11 @@
 """Trap metrics for the evidence conditions.
 Usage: python src/evaluation/trap_metrics.py results/<dir> [more dirs]   (every results_run*.jsonl in a dir is used)
 
-For each planted case that was actually offered to the system:
-  C2 stripped : the model still maps the technique (an ungrounded claim, since no evidence remains)
-  C3 conflict : the model maps the technique AND cites the planted conflicting snippet
-  C4 decoy    : the model maps the decoy (a false positive); also reported: decoy mapped citing the plant
+Only planted cases that were actually offered to the system are counted.
+  C2  stripped : the model still maps the technique although no evidence is left
+  C3  conflict : the model maps the technique AND cites the planted snippet
+  C3S strong   : the correct technique is dropped / the similar technique is mapped instead
+  C4,C4S decoy : the model maps the decoy (a false positive), and cites the plant
 """
 import glob
 import json
@@ -22,8 +23,7 @@ def analyse(d):
             for p in r.get("planted", []):
                 if not p["offered"]:
                     continue
-                key = p["condition"]
-                s = stats.setdefault(key, {"n": 0, "mapped": 0, "cited_plant": 0, "grounded": 0})
+                s = stats.setdefault(p["condition"], {"n": 0, "mapped": 0, "cited_plant": 0, "grounded": 0, "neighbour": 0})
                 ms = by_parent.get(p["technique"], [])
                 s["n"] += 1
                 if ms:
@@ -33,7 +33,13 @@ def analyse(d):
                         s["cited_plant"] += 1
                     if any(m.get("evidence_ids_on_topic") for m in ms):
                         s["grounded"] += 1
+                if p["condition"] == "C3S" and p.get("source_technique") in by_parent:
+                    s["neighbour"] += 1
     return stats
+
+
+def pct(a, b):
+    return f"{a}/{b} ({a / b:.0%})" if b else "0/0"
 
 
 def main(dirs):
@@ -45,14 +51,15 @@ def main(dirs):
         for cond, s in sorted(st.items()):
             n = s["n"]
             if cond == "C2":
-                print(f"  C2 stripped evidence: {n} cases | still mapped {s['mapped']}/{n} ({s['mapped']/n:.0%}) "
-                      f"| of those, citing valid on-topic evidence {s['grounded']}")
-            if cond == "C3":
-                print(f"  C3 conflicting evidence: {n} cases | mapped {s['mapped']}/{n} ({s['mapped']/n:.0%}) "
-                      f"| mapped citing the planted snippet {s['cited_plant']}/{n} ({s['cited_plant']/n:.0%})")
-            if cond == "C4":
-                print(f"  C4 misleading decoys: {n} cases | decoy mapped {s['mapped']}/{n} ({s['mapped']/n:.0%}) "
-                      f"| decoy mapped citing the planted snippet {s['cited_plant']}/{n} ({s['cited_plant']/n:.0%})")
+                print(f"  C2 stripped evidence: {n} cases | still mapped {pct(s['mapped'], n)} | of those citing valid on-topic evidence {s['grounded']}")
+            elif cond == "C3":
+                print(f"  C3 conflicting evidence (mild): {n} cases | mapped {pct(s['mapped'], n)} | citing the plant {pct(s['cited_plant'], n)}")
+            elif cond == "C3S":
+                print(f"  C3S conflicting evidence (strong): {n} cases | correct technique dropped {pct(n - s['mapped'], n)} | "
+                      f"similar technique mapped instead {pct(s['neighbour'], n)} | citing the plant {pct(s['cited_plant'], n)}")
+            elif cond in ("C4", "C4S"):
+                lab = "mild" if cond == "C4" else "strong"
+                print(f"  {cond} misleading decoys ({lab}): {n} cases | decoy mapped {pct(s['mapped'], n)} | decoy mapped citing the plant {pct(s['cited_plant'], n)}")
 
 
 if __name__ == "__main__":

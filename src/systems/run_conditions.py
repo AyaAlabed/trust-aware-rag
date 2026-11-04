@@ -32,7 +32,7 @@ ps.attach_packs = attach_with_condition
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--system", required=True, choices=["standard", "agentic"])
-    ap.add_argument("--condition", required=True, choices=["C1", "C2", "C3", "C4"])
+    ap.add_argument("--condition", required=True, choices=["C1", "C2", "C3", "C3S", "C4", "C4S"])
     ap.add_argument("--split", default="dev", choices=["train", "dev", "test"])
     ap.add_argument("--n", type=int, default=3)
     ap.add_argument("--run", type=int, default=0)
