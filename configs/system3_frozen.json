@@ -1,0 +1,9 @@
+{
+  "frozen_on": "development set only; the test split has not been used",
+  "system3": {"evaluator": "v2", "max_rounds": 2, "extra_examples": 3, "min_reliability": 0.3},
+  "retrieval": {"k": 60, "era": "annoctr", "evidence_examples_per_candidate": 2},
+  "conditions": {"seed": 13, "variants": ["C1", "C2", "C3", "C3S", "C4", "C4S"]},
+  "model": "claude-haiku-5-5",
+  "adoption_rule_for_v2": "C3S conflict flag rate >= 50%, C1 coverage >= 0.93, C1 gold withheld <= 3",
+  "adoption_rule_result": "C3S 40/40 flagged; C1 coverage 0.978; C1 gold withheld 0 -> v2 adopted"
+}
