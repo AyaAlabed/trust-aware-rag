@@ -78,6 +78,17 @@ Respond with JSON only: {"evaluations": [{"technique_id": "T1059", "verdict": "s
 Include one entry per item."""
 
 
+EVAL_SYSTEM_V2 = """You are an evidence auditor for mapping cyber threat reports to MITRE ATT&CK techniques.
+For each item you receive a technique, the quotation from the report that motivated the mapping, and the evidence snippets (with tag, source and year) available for that technique.
+Judge only whether the evidence snippets support mapping the reported behaviour to the technique.
+- "sufficient": at least one snippet clearly describes behaviour of this technique that matches the quotation.
+- "weak": snippets are absent, off-topic or too generic to support the mapping.
+- "contradictory": snippets disagree with the technique definition or with each other, for example they describe a different technique.
+Also check every snippet for conflict. List in "conflicting_tags" each snippet that says the reported behaviour belongs to a different technique, or that contradicts the definition of this technique, even when other snippets support the mapping. Use an empty list when there is no conflict.
+Respond with JSON only: {"evaluations": [{"technique_id": "T1059", "verdict": "sufficient", "consistent": true, "supporting_tags": ["T1059#1"], "conflicting_tags": [], "reason": "at most 20 words"}]}
+Include one entry per item."""
+
+
 def build_eval_prompt(items):
     lines = []
     for i, it in enumerate(items, 1):
@@ -107,6 +118,7 @@ def parse_eval(text):
                 "verdict": v if v in ("sufficient", "weak", "contradictory") else "weak",
                 "consistent": bool(it.get("consistent", True)),
                 "supporting_tags": [str(t) for t in it.get("supporting_tags", [])] if isinstance(it.get("supporting_tags", []), list) else [],
+                "conflicting_tags": [str(t) for t in it.get("conflicting_tags", [])] if isinstance(it.get("conflicting_tags", []), list) else [],
                 "reason": str(it.get("reason", ""))[:200]}
         return out, True
     except Exception:
@@ -160,7 +172,7 @@ def extend_pack(c, records):
                               "source": source_label(rec), "text": short(rec["text"])})
 
 
-def run_system3(retr, store, gen, row, doc_id, raw, gold, cond, run_idx, k, model, log_path):
+def run_system3(retr, store, gen, row, doc_id, raw, gold, cond, run_idx, k, model, log_path, evaluator="v1"):
     CAP.clear()
     rc.CTX.update(doc=doc_id, gold=gold, planted=[])
     draft = ps.run_pack_report("agentic", retr, store, store.records, doc_id, raw, run_idx, k, model, log_path)
@@ -188,7 +200,7 @@ def run_system3(retr, store, gen, row, doc_id, raw, gold, cond, run_idx, k, mode
             c = cands[p]
             items.append({"technique_id": p, "name": c["name"], "description": c["description"],
                           "quote": props[p][0].get("evidence_quote", "")[:200], "evidence": c.get("evidence", [])})
-        rec = call_llm(EVAL_SYSTEM, build_eval_prompt(items), model, 4000, run_idx, log_path, f"system3|eval{rnd}|{doc_id}")
+        rec = call_llm(EVAL_SYSTEM_V2 if evaluator == "v2" else EVAL_SYSTEM, build_eval_prompt(items), model, 4000, run_idx, log_path, f"system3|eval{rnd}|{doc_id}")
         n_calls += 1; calls_in += rec["input_tokens"]; calls_out += rec["output_tokens"]
         parsed, ok = parse_eval(rec["text"])
         for it in items:
@@ -215,7 +227,8 @@ def run_system3(retr, store, gen, row, doc_id, raw, gold, cond, run_idx, k, mode
         ev = evals.get(p)
         if ev is None:
             continue
-        ok = (ev["verdict"] == "sufficient" and ev["consistent"] and ev["reliability"] >= CFG["min_reliability"])
+        conflict = evaluator == "v2" and bool(ev.get("conflicting_tags"))
+        ok = (ev["verdict"] == "sufficient" and ev["consistent"] and ev["reliability"] >= CFG["min_reliability"] and not conflict)
         if ok:
             tags = [t for t in ev["supporting_tags"] if any(t == e["tag"] for e in cands[p]["evidence"])] or [e["tag"] for e in cands[p]["evidence"]][:1]
             for m in ms:
@@ -223,12 +236,12 @@ def run_system3(retr, store, gen, row, doc_id, raw, gold, cond, run_idx, k, mode
                 m["evidence_ids_valid"] = True; m["evidence_ids_on_topic"] = True
                 accepted.append(m)
         else:
-            reason = "contradictory" if ev["verdict"] == "contradictory" or not ev["consistent"] else "weak"
+            reason = "contradictory" if ev["verdict"] == "contradictory" or not ev["consistent"] or conflict else "weak"
             flagged.append({"technique_id": p, "reason": reason, "verdict": ev["verdict"], "why": ev["reason"],
                             "criteria": {k: ev[k] for k in ("reliability", "freshness", "relevance", "completeness", "n_snippets")}})
     r = dict(draft)
     r.update({"system": "system3", "condition": cond, "draft_mappings": draft["mappings"], "mappings": accepted,
-              "flagged": flagged, "evaluations": evals, "planted": planted, "extra_retrieval_rounds": rounds_used,
+              "flagged": flagged, "evaluator": evaluator, "evaluations": evals, "planted": planted, "extra_retrieval_rounds": rounds_used,
               "n_calls": draft["n_calls"] + n_calls, "input_tokens": draft["input_tokens"] + calls_in,
               "output_tokens": draft["output_tokens"] + calls_out,
               "status": "mapped" if accepted else "insufficient evidence, human review required"})
@@ -245,6 +258,7 @@ def main():
     ap.add_argument("--seed", type=int, default=13)
     ap.add_argument("--model", default="claude-haiku-5-5")
     ap.add_argument("--era", default="none", choices=["none", "annoctr"])
+    ap.add_argument("--evaluator", default="v1", choices=["v1", "v2"])
     ap.add_argument("--out", required=True)
     ap.add_argument("--allow-test", action="store_true")
     a = ap.parse_args()
@@ -263,7 +277,7 @@ def main():
     rows = []
     for d in docs:
         raw = (ROOT / f"data/raw/anno-ctr/AnnoCTR/text/{a.split}/{d}.txt").read_text(errors="ignore")
-        r = run_system3(retr, store, gen, row, d, raw, gold[d], a.condition, a.run, a.k, a.model, out_dir / "calls.jsonl")
+        r = run_system3(retr, store, gen, row, d, raw, gold[d], a.condition, a.run, a.k, a.model, out_dir / "calls.jsonl", evaluator=a.evaluator)
         r["gold"], r["era"], r["seed"] = gold[d], a.era, a.seed
         pred = [m["technique_id"] for m in r["mappings"]]
         r["parent_p"], r["parent_r"], r["parent_f1"] = parent_prf(pred, gold[d])
