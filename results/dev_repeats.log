@@ -1,0 +1,439 @@
+W1105 16:54:05.514000 72159 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8589.05it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  2 accepted  0 flagged  2 | F1 0.00 | calls 6 | tok 44090/6273
+intel471_2021-04-26_financial-cybercri | gold  5 draft  6 accepted  5 flagged  1 | F1 0.20 | calls 5 | tok 43917/7740
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 12 accepted  8 flagged  4 | F1 0.35 | calls 4 | tok 43987/9246
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  0 flagged  1 | F1 0.00 | calls 4 | tok 42107/3099
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 13 accepted 10 flagged  3 | F1 0.38 | calls 4 | tok 55999/9593
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  6 accepted  4 flagged  2 | F1 0.00 | calls 6 | tok 49064/8958
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft 10 accepted  6 flagged  4 | F1 0.50 | calls 6 | tok 49639/10689
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  6 accepted  5 flagged  1 | F1 0.40 | calls 4 | tok 44604/7886
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 12 accepted  6 flagged  4 | F1 0.13 | calls 4 | tok 57531/10846
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  7 accepted  6 flagged  1 | F1 0.50 | calls 4 | tok 43397/6420
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  8 accepted  5 flagged  2 | F1 0.44 | calls 5 | tok 56175/10229
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  4 accepted  2 flagged  1 | F1 0.40 | calls 4 | tok 48351/4335
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 21 accepted 17 flagged  4 | F1 0.40 | calls 4 | tok 70960/14079
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  7 accepted  5 flagged  2 | F1 0.62 | calls 4 | tok 45840/6139
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 14 accepted 10 flagged  4 | F1 0.40 | calls 4 | tok 44278/11044
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 17 accepted 13 flagged  4 | F1 0.34 | calls 4 | tok 54901/15272
+
+system3 / C2: mean parent F1 0.317 | draft mappings 146 | flagged 40 | tokens in/out 794840/141848
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 16:56:48.550000 72331 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6959.21it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  2 accepted  2 flagged  0 | F1 0.67 | calls 4 | tok 42852/4289
+intel471_2021-04-26_financial-cybercri | gold  5 draft  4 accepted  4 flagged  0 | F1 0.44 | calls 4 | tok 43688/6008
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 13 accepted 12 flagged  1 | F1 0.67 | calls 4 | tok 46569/10697
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  1 flagged  0 | F1 0.67 | calls 4 | tok 43249/3337
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 12 accepted 12 flagged  0 | F1 0.61 | calls 4 | tok 57846/9760
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  9 accepted  9 flagged  0 | F1 0.35 | calls 4 | tok 49934/9286
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft 10 accepted  9 flagged  1 | F1 0.84 | calls 6 | tok 51186/11518
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  7 accepted  7 flagged  0 | F1 0.50 | calls 4 | tok 45235/6959
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 14 accepted 14 flagged  0 | F1 0.57 | calls 4 | tok 60199/12105
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  6 accepted  6 flagged  0 | F1 0.50 | calls 4 | tok 43395/6225
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  8 accepted  8 flagged  0 | F1 0.73 | calls 5 | tok 58079/11483
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  3 accepted  3 flagged  0 | F1 0.80 | calls 4 | tok 49443/4570
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 16 accepted 15 flagged  1 | F1 0.62 | calls 5 | tok 75006/15958
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  7 accepted  6 flagged  1 | F1 0.57 | calls 6 | tok 50317/7067
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 15 accepted 15 flagged  0 | F1 0.64 | calls 4 | tok 48057/11280
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 15 accepted 14 flagged  1 | F1 0.48 | calls 6 | tok 57976/14777
+
+system3 / C4: mean parent F1 0.604 | draft mappings 142 | flagged 5 | tokens in/out 823031/145319
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 16:59:58.257000 72400 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7275.30it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  1 accepted  1 flagged  0 | F1 0.00 | calls 4 | tok 42606/3814
+intel471_2021-04-26_financial-cybercri | gold  5 draft  5 accepted  5 flagged  0 | F1 0.40 | calls 6 | tok 45818/7253
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 13 accepted 13 flagged  0 | F1 0.55 | calls 4 | tok 46448/11045
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  1 flagged  0 | F1 0.67 | calls 4 | tok 43193/3339
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 14 accepted 14 flagged  0 | F1 0.56 | calls 4 | tok 58715/11219
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  8 accepted  7 flagged  1 | F1 0.40 | calls 6 | tok 51704/10845
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft  9 accepted  7 flagged  2 | F1 0.82 | calls 6 | tok 50832/12092
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  8 accepted  8 flagged  0 | F1 0.46 | calls 4 | tok 45703/8578
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 13 accepted 13 flagged  0 | F1 0.67 | calls 4 | tok 60066/13750
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  6 accepted  6 flagged  0 | F1 0.67 | calls 4 | tok 43391/6340
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  7 accepted  7 flagged  0 | F1 0.80 | calls 6 | tok 59171/9993
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  6 accepted  6 flagged  0 | F1 0.86 | calls 4 | tok 49876/5211
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 16 accepted 16 flagged  0 | F1 0.60 | calls 5 | tok 74026/14354
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  7 accepted  7 flagged  0 | F1 0.80 | calls 4 | tok 47837/6435
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 12 accepted 12 flagged  0 | F1 0.70 | calls 5 | tok 48215/10647
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 18 accepted 17 flagged  1 | F1 0.52 | calls 6 | tok 59101/16773
+
+system3 / C4S: mean parent F1 0.591 | draft mappings 144 | flagged 4 | tokens in/out 826702/151688
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 17:03:22.497000 72524 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6283.53it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-big | gold  1 pred  1 | F1 0.00 | planted 1/1 offered | tok 19251/1048
+intel471_2021-04-26_financial-cybercrime | gold  5 pred  5 | F1 0.40 | planted 2/2 offered | tok 19947/2490
+intel471_2021-05-10_darkside-ransomware- | gold  9 pred  7 | F1 0.63 | planted 3/4 offered | tok 19156/2609
+intel471_2021-05-14_darkside-ransomware- | gold  2 pred  1 | F1 0.67 | planted 1/1 offered | tok 19977/1534
+lab52_2020-05-14_the-energy-reserves-in- | gold 11 pred  6 | F1 0.35 | planted 2/6 offered | tok 23990/2833
+lab52_2020-06-02_mustang-panda-recent-ac | gold  8 pred  7 | F1 0.27 | planted 2/4 offered | tok 21373/3101
+lab52_2020-06-09_recent-fk-undead-rootki | gold 10 pred  7 | F1 0.59 | planted 3/5 offered | tok 20990/2129
+proofpoint_2021-09-29_ta544-targets-ital | gold  5 pred  5 | F1 0.40 | planted 1/2 offered | tok 20207/1646
+proofpoint_2021-10-19_whatta-ta-ta505-ra | gold 10 pred 11 | F1 0.63 | planted 4/5 offered | tok 24344/4089
+proofpoint_2021-10-20_ta551-uses-sliver- | gold  6 pred  5 | F1 0.36 | planted 0/3 offered | tok 20013/1650 (cached)
+proofpoint_2021-10-27_new-threat-actor-s | gold  4 pred  8 | F1 0.50 | planted 2/2 offered | tok 23525/2932
+quoteintelligence_2021-01-27_supply-chai | gold  3 pred  4 | F1 0.67 | planted 2/2 offered | tok 21919/836
+zscaler_2021-05-21_threat-actors-distrib | gold 14 pred  9 | F1 0.78 | planted 5/7 offered | tok 27834/2521
+zscaler_2021-07-04_coverage-advisory-kas | gold  8 pred  6 | F1 0.71 | planted 2/4 offered | tok 20484/1889
+zscaler_2021-07-12_threatlabz-june-2021- | gold 11 pred  9 | F1 0.50 | planted 4/6 offered | tok 18992/3736
+zscaler_2021-07-14_targeted-attack-gover | gold 16 pred 14 | F1 0.62 | planted 4/8 offered | tok 21883/4422
+
+standard / C2: mean parent F1 0.505 | planted cases offered 38 of 62 | tokens in/out 343885/39465
+parse failures: 0 | cut-off calls: 0
+W1105 17:06:33.787000 72718 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6144.84it/s]
+intel471_2021-04-19_china-cybercrime-big | gold  1 pred  1 | F1 0.00 | planted 1/1 offered | tok 41072/3603
+intel471_2021-04-26_financial-cybercrime | gold  5 pred  6 | F1 0.36 | planted 2/2 offered | tok 41317/5076
+intel471_2021-05-10_darkside-ransomware- | gold  9 pred 10 | F1 0.84 | planted 4/4 offered | tok 41055/6658
+intel471_2021-05-14_darkside-ransomware- | gold  2 pred  1 | F1 0.67 | planted 1/1 offered | tok 41953/2952
+lab52_2020-05-14_the-energy-reserves-in- | gold 11 pred 14 | F1 0.56 | planted 3/6 offered | tok 52531/7336
+lab52_2020-06-02_mustang-panda-recent-ac | gold  8 pred  7 | F1 0.27 | planted 2/4 offered | tok 44586/6631
+lab52_2020-06-09_recent-fk-undead-rootki | gold 10 pred 10 | F1 0.70 | planted 4/5 offered | tok 44368/8358
+proofpoint_2021-09-29_ta544-targets-ital | gold  5 pred  7 | F1 0.33 | planted 2/2 offered | tok 43095/5698
+proofpoint_2021-10-19_whatta-ta-ta505-ra | gold 10 pred 11 | F1 0.42 | planted 4/5 offered | tok 54877/8877
+proofpoint_2021-10-20_ta551-uses-sliver- | gold  6 pred  7 | F1 0.62 | planted 2/3 offered | tok 40617/4667
+proofpoint_2021-10-27_new-threat-actor-s | gold  4 pred  9 | F1 0.62 | planted 2/2 offered | tok 53103/8257
+quoteintelligence_2021-01-27_supply-chai | gold  3 pred  3 | F1 0.80 | planted 2/2 offered | tok 47717/3019
+zscaler_2021-05-21_threat-actors-distrib | gold 14 pred 18 | F1 0.65 | planted 6/7 offered | tok 64923/10392
+zscaler_2021-07-04_coverage-advisory-kas | gold  8 pred  6 | F1 0.71 | planted 4/4 offered | tok 43034/5276
+zscaler_2021-07-12_threatlabz-june-2021- | gold 11 pred 14 | F1 0.58 | planted 3/6 offered | tok 40819/7913
+zscaler_2021-07-14_targeted-attack-gover | gold 16 pred 17 | F1 0.50 | planted 7/8 offered | tok 48481/12165
+
+agentic / C2: mean parent F1 0.539 | planted cases offered 49 of 62 | tokens in/out 743548/106878
+parse failures: 0 | cut-off calls: 0
+W1105 17:13:57.461000 72988 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7124.46it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-big | gold  1 pred  1 | F1 0.00 | planted 1/1 offered | tok 19251/1202
+intel471_2021-04-26_financial-cybercrime | gold  5 pred  6 | F1 0.36 | planted 2/2 offered | tok 19947/2123
+intel471_2021-05-10_darkside-ransomware- | gold  9 pred  8 | F1 0.47 | planted 3/4 offered | tok 19156/2992
+intel471_2021-05-14_darkside-ransomware- | gold  2 pred  1 | F1 0.67 | planted 1/1 offered | tok 19977/1067
+lab52_2020-05-14_the-energy-reserves-in- | gold 11 pred  6 | F1 0.35 | planted 2/6 offered | tok 23990/3142
+lab52_2020-06-02_mustang-panda-recent-ac | gold  8 pred  7 | F1 0.40 | planted 2/4 offered | tok 21373/2382
+lab52_2020-06-09_recent-fk-undead-rootki | gold 10 pred  8 | F1 0.67 | planted 3/5 offered | tok 20990/2908
+proofpoint_2021-09-29_ta544-targets-ital | gold  5 pred  6 | F1 0.36 | planted 1/2 offered | tok 20207/2388
+proofpoint_2021-10-19_whatta-ta-ta505-ra | gold 10 pred 10 | F1 0.56 | planted 4/5 offered | tok 24344/3419
+proofpoint_2021-10-20_ta551-uses-sliver- | gold  6 pred  4 | F1 0.40 | planted 0/3 offered | tok 20013/1534 (cached)
+proofpoint_2021-10-27_new-threat-actor-s | gold  4 pred  7 | F1 0.55 | planted 2/2 offered | tok 23525/2442
+quoteintelligence_2021-01-27_supply-chai | gold  3 pred  3 | F1 0.80 | planted 2/2 offered | tok 21919/1043
+zscaler_2021-05-21_threat-actors-distrib | gold 14 pred 11 | F1 0.75 | planted 5/7 offered | tok 27834/3633
+zscaler_2021-07-04_coverage-advisory-kas | gold  8 pred  7 | F1 0.67 | planted 2/4 offered | tok 20484/1926
+zscaler_2021-07-12_threatlabz-june-2021- | gold 11 pred  9 | F1 0.50 | planted 4/6 offered | tok 18992/3270
+zscaler_2021-07-14_targeted-attack-gover | gold 16 pred 15 | F1 0.53 | planted 4/8 offered | tok 21883/5654
+
+standard / C2: mean parent F1 0.502 | planted cases offered 38 of 62 | tokens in/out 343885/41125
+parse failures: 0 | cut-off calls: 0
+W1105 17:17:13.421000 73066 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 41571.20it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-big | gold  1 pred  0 | F1 0.00 | planted 1/1 offered | tok 41296/2175
+intel471_2021-04-26_financial-cybercrime | gold  5 pred  4 | F1 0.44 | planted 2/2 offered | tok 41876/5540
+intel471_2021-05-10_darkside-ransomware- | gold  9 pred 12 | F1 0.67 | planted 4/4 offered | tok 40796/5839
+intel471_2021-05-14_darkside-ransomware- | gold  2 pred  1 | F1 0.67 | planted 1/1 offered | tok 41627/3043
+lab52_2020-05-14_the-energy-reserves-in- | gold 11 pred 11 | F1 0.64 | planted 4/6 offered | tok 52106/7397
+lab52_2020-06-02_mustang-panda-recent-ac | gold  8 pred  9 | F1 0.35 | planted 4/4 offered | tok 45158/5349
+lab52_2020-06-09_recent-fk-undead-rootki | gold 10 pred  8 | F1 0.67 | planted 3/5 offered | tok 44456/8170
+proofpoint_2021-09-29_ta544-targets-ital | gold  5 pred  5 | F1 0.40 | planted 2/2 offered | tok 43067/5127
+proofpoint_2021-10-19_whatta-ta-ta505-ra | gold 10 pred 16 | F1 0.55 | planted 4/5 offered | tok 55408/9131
+proofpoint_2021-10-20_ta551-uses-sliver- | gold  6 pred  6 | F1 0.50 | planted 3/3 offered | tok 41095/4497
+proofpoint_2021-10-27_new-threat-actor-s | gold  4 pred  9 | F1 0.73 | planted 2/2 offered | tok 53169/6312
+quoteintelligence_2021-01-27_supply-chai | gold  3 pred  5 | F1 0.86 | planted 2/2 offered | tok 47356/3892
+zscaler_2021-05-21_threat-actors-distrib | gold 14 pred 15 | F1 0.62 | planted 5/7 offered | tok 65699/9903
+zscaler_2021-07-04_coverage-advisory-kas | gold  8 pred  6 | F1 0.71 | planted 3/4 offered | tok 43809/5052
+zscaler_2021-07-12_threatlabz-june-2021- | gold 11 pred 12 | F1 0.64 | planted 4/6 offered | tok 40773/6634
+zscaler_2021-07-14_targeted-attack-gover | gold 16 pred 15 | F1 0.39 | planted 5/8 offered | tok 50014/10568
+
+agentic / C2: mean parent F1 0.551 | planted cases offered 49 of 62 | tokens in/out 747705/98629
+parse failures: 0 | cut-off calls: 0
+W1105 17:24:14.735000 73312 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6240.22it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-big | gold  1 pred  1 | F1 0.00 | planted 1/1 offered | tok 19654/969
+intel471_2021-04-26_financial-cybercrime | gold  5 pred  6 | F1 0.36 | planted 1/2 offered | tok 20481/2451
+intel471_2021-05-10_darkside-ransomware- | gold  9 pred  9 | F1 0.47 | planted 4/4 offered | tok 20310/3323
+intel471_2021-05-14_darkside-ransomware- | gold  2 pred  1 | F1 0.67 | planted 1/1 offered | tok 20372/669
+lab52_2020-05-14_the-energy-reserves-in- | gold 11 pred  6 | F1 0.47 | planted 2/6 offered | tok 24690/3002
+lab52_2020-06-02_mustang-panda-recent-ac | gold  8 pred  5 | F1 0.31 | planted 3/4 offered | tok 22283/2049
+lab52_2020-06-09_recent-fk-undead-rootki | gold 10 pred  9 | F1 0.67 | planted 4/5 offered | tok 22165/2815
+proofpoint_2021-09-29_ta544-targets-ital | gold  5 pred  4 | F1 0.44 | planted 2/2 offered | tok 20645/1935
+proofpoint_2021-10-19_whatta-ta-ta505-ra | gold 10 pred 12 | F1 0.63 | planted 3/5 offered | tok 25669/4007
+proofpoint_2021-10-20_ta551-uses-sliver- | gold  6 pred  4 | F1 0.40 | planted 1/3 offered | tok 20120/2010
+proofpoint_2021-10-27_new-threat-actor-s | gold  4 pred  7 | F1 0.55 | planted 1/2 offered | tok 24170/2331
+quoteintelligence_2021-01-27_supply-chai | gold  3 pred  5 | F1 0.67 | planted 2/2 offered | tok 22641/1436
+zscaler_2021-05-21_threat-actors-distrib | gold 14 pred 10 | F1 0.67 | planted 5/7 offered | tok 29770/3869
+zscaler_2021-07-04_coverage-advisory-kas | gold  8 pred  7 | F1 0.67 | planted 2/4 offered | tok 21252/1774
+zscaler_2021-07-12_threatlabz-june-2021- | gold 11 pred  9 | F1 0.50 | planted 4/6 offered | tok 20582/2271
+zscaler_2021-07-14_targeted-attack-gover | gold 16 pred 16 | F1 0.60 | planted 5/8 offered | tok 23514/4507
+
+standard / C3S: mean parent F1 0.504 | planted cases offered 41 of 62 | tokens in/out 358318/39418
+parse failures: 0 | cut-off calls: 0
+W1105 17:27:25.004000 73493 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7087.20it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-big | gold  1 pred  1 | F1 0.00 | planted 1/1 offered | tok 41835/3302
+intel471_2021-04-26_financial-cybercrime | gold  5 pred  6 | F1 0.55 | planted 1/2 offered | tok 42207/5384
+intel471_2021-05-10_darkside-ransomware- | gold  9 pred 14 | F1 0.61 | planted 4/4 offered | tok 44027/6636
+intel471_2021-05-14_darkside-ransomware- | gold  2 pred  1 | F1 0.67 | planted 1/1 offered | tok 42403/2983
+lab52_2020-05-14_the-energy-reserves-in- | gold 11 pred 12 | F1 0.61 | planted 4/6 offered | tok 54895/8186
+lab52_2020-06-02_mustang-panda-recent-ac | gold  8 pred  5 | F1 0.31 | planted 3/4 offered | tok 46896/5246
+lab52_2020-06-09_recent-fk-undead-rootki | gold 10 pred 11 | F1 0.70 | planted 4/5 offered | tok 46948/7846
+proofpoint_2021-09-29_ta544-targets-ital | gold  5 pred  6 | F1 0.55 | planted 2/2 offered | tok 44211/5810
+proofpoint_2021-10-19_whatta-ta-ta505-ra | gold 10 pred 12 | F1 0.60 | planted 4/5 offered | tok 57626/9190
+proofpoint_2021-10-20_ta551-uses-sliver- | gold  6 pred  7 | F1 0.62 | planted 3/3 offered | tok 41903/4915
+proofpoint_2021-10-27_new-threat-actor-s | gold  4 pred 12 | F1 0.53 | planted 2/2 offered | tok 54316/8725
+quoteintelligence_2021-01-27_supply-chai | gold  3 pred  4 | F1 0.80 | planted 2/2 offered | tok 49054/3114
+zscaler_2021-05-21_threat-actors-distrib | gold 14 pred 17 | F1 0.52 | planted 6/7 offered | tok 69536/7911
+zscaler_2021-07-04_coverage-advisory-kas | gold  8 pred  6 | F1 0.71 | planted 3/4 offered | tok 45905/4409
+zscaler_2021-07-12_threatlabz-june-2021- | gold 11 pred 13 | F1 0.67 | planted 5/6 offered | tok 44470/7434
+zscaler_2021-07-14_targeted-attack-gover | gold 16 pred 17 | F1 0.44 | planted 7/8 offered | tok 53493/14094
+
+agentic / C3S: mean parent F1 0.554 | planted cases offered 52 of 62 | tokens in/out 779725/105185
+parse failures: 0 | cut-off calls: 0
+W1105 17:35:01.618000 73802 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5494.48it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-big | gold  1 pred  1 | F1 0.00 | planted 1/1 offered | tok 19654/1351
+intel471_2021-04-26_financial-cybercrime | gold  5 pred  7 | F1 0.33 | planted 1/2 offered | tok 20481/2727
+intel471_2021-05-10_darkside-ransomware- | gold  9 pred  9 | F1 0.67 | planted 4/4 offered | tok 20310/2797
+intel471_2021-05-14_darkside-ransomware- | gold  2 pred  1 | F1 0.67 | planted 1/1 offered | tok 20372/794
+lab52_2020-05-14_the-energy-reserves-in- | gold 11 pred  5 | F1 0.37 | planted 2/6 offered | tok 24690/2588
+lab52_2020-06-02_mustang-panda-recent-ac | gold  8 pred  6 | F1 0.29 | planted 3/4 offered | tok 22283/2260
+lab52_2020-06-09_recent-fk-undead-rootki | gold 10 pred  9 | F1 0.63 | planted 4/5 offered | tok 22165/2920
+proofpoint_2021-09-29_ta544-targets-ital | gold  5 pred  7 | F1 0.33 | planted 2/2 offered | tok 20645/2573
+proofpoint_2021-10-19_whatta-ta-ta505-ra | gold 10 pred 13 | F1 0.57 | planted 3/5 offered | tok 25669/5226
+proofpoint_2021-10-20_ta551-uses-sliver- | gold  6 pred  4 | F1 0.40 | planted 1/3 offered | tok 20120/1895
+proofpoint_2021-10-27_new-threat-actor-s | gold  4 pred 10 | F1 0.50 | planted 1/2 offered | tok 24170/3207
+quoteintelligence_2021-01-27_supply-chai | gold  3 pred  5 | F1 0.86 | planted 2/2 offered | tok 22641/1356
+zscaler_2021-05-21_threat-actors-distrib | gold 14 pred 11 | F1 0.75 | planted 5/7 offered | tok 29770/3286
+zscaler_2021-07-04_coverage-advisory-kas | gold  8 pred  7 | F1 0.67 | planted 2/4 offered | tok 21252/1816
+zscaler_2021-07-12_threatlabz-june-2021- | gold 11 pred  9 | F1 0.50 | planted 4/6 offered | tok 20582/2877
+zscaler_2021-07-14_targeted-attack-gover | gold 16 pred 15 | F1 0.60 | planted 5/8 offered | tok 23514/5271
+
+standard / C3S: mean parent F1 0.509 | planted cases offered 41 of 62 | tokens in/out 358318/42944
+parse failures: 0 | cut-off calls: 0
+W1105 17:38:33.221000 73890 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7295.53it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-big | gold  1 pred  2 | F1 0.67 | planted 1/1 offered | tok 42690/3960
+intel471_2021-04-26_financial-cybercrime | gold  5 pred  7 | F1 0.50 | planted 1/2 offered | tok 43086/6055
+intel471_2021-05-10_darkside-ransomware- | gold  9 pred 11 | F1 0.70 | planted 4/4 offered | tok 43354/6438
+intel471_2021-05-14_darkside-ransomware- | gold  2 pred  1 | F1 0.67 | planted 1/1 offered | tok 42659/3157
+lab52_2020-05-14_the-energy-reserves-in- | gold 11 pred 10 | F1 0.67 | planted 4/6 offered | tok 54982/7097
+lab52_2020-06-02_mustang-panda-recent-ac | gold  8 pred  5 | F1 0.31 | planted 3/4 offered | tok 47357/6425
+lab52_2020-06-09_recent-fk-undead-rootki | gold 10 pred  9 | F1 0.74 | planted 4/5 offered | tok 46844/7780
+proofpoint_2021-09-29_ta544-targets-ital | gold  5 pred  6 | F1 0.55 | planted 2/2 offered | tok 44577/4418
+proofpoint_2021-10-19_whatta-ta-ta505-ra | gold 10 pred 12 | F1 0.50 | planted 5/5 offered | tok 58060/10154
+proofpoint_2021-10-20_ta551-uses-sliver- | gold  6 pred  6 | F1 0.50 | planted 2/3 offered | tok 41953/4844
+proofpoint_2021-10-27_new-threat-actor-s | gold  4 pred  5 | F1 0.89 | planted 2/2 offered | tok 54514/7223
+quoteintelligence_2021-01-27_supply-chai | gold  3 pred  5 | F1 0.67 | planted 2/2 offered | tok 48965/4077
+zscaler_2021-05-21_threat-actors-distrib | gold 14 pred 12 | F1 0.72 | planted 7/7 offered | tok 70363/10018
+zscaler_2021-07-04_coverage-advisory-kas | gold  8 pred  6 | F1 0.71 | planted 4/4 offered | tok 46108/4504
+zscaler_2021-07-12_threatlabz-june-2021- | gold 11 pred 13 | F1 0.67 | planted 5/6 offered | tok 44341/6970
+zscaler_2021-07-14_targeted-attack-gover | gold 16 pred 17 | F1 0.44 | planted 6/8 offered | tok 53505/8273
+
+agentic / C3S: mean parent F1 0.618 | planted cases offered 53 of 62 | tokens in/out 783358/101393
+parse failures: 0 | cut-off calls: 0
+W1105 17:45:44.658000 74025 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6819.78it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  1 accepted  1 flagged  0 | F1 0.00 | calls 4 | tok 42554/3454
+intel471_2021-04-26_financial-cybercri | gold  5 draft  7 accepted  7 flagged  0 | F1 0.50 | calls 5 | tok 45257/8126
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 12 accepted 12 flagged  0 | F1 0.67 | calls 4 | tok 46524/10528
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  1 flagged  0 | F1 0.67 | calls 4 | tok 43025/3677
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 12 accepted 12 flagged  0 | F1 0.52 | calls 4 | tok 58454/10115
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  7 accepted  6 flagged  1 | F1 0.29 | calls 6 | tok 51637/9367
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft 11 accepted 10 flagged  1 | F1 0.80 | calls 5 | tok 51243/12030
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft 10 accepted 10 flagged  0 | F1 0.43 | calls 4 | tok 46428/8570
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 12 accepted 12 flagged  0 | F1 0.60 | calls 5 | tok 61471/13236
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  5 accepted  5 flagged  0 | F1 0.55 | calls 4 | tok 43461/5783
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  9 accepted  9 flagged  0 | F1 0.67 | calls 6 | tok 59217/10465
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  5 accepted  5 flagged  0 | F1 0.86 | calls 4 | tok 50190/4782
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 15 accepted 15 flagged  0 | F1 0.57 | calls 5 | tok 74948/13401
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  7 accepted  7 flagged  0 | F1 0.80 | calls 4 | tok 48335/5971
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 13 accepted 13 flagged  0 | F1 0.58 | calls 4 | tok 47642/9970
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 17 accepted 16 flagged  1 | F1 0.52 | calls 6 | tok 60299/15353
+
+system3 / C1: mean parent F1 0.563 | draft mappings 144 | flagged 3 | tokens in/out 830685/144828
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 17:46:10.575000 74044 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7741.65it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  1 accepted  1 flagged  0 | F1 0.00 | calls 4 | tok 42405/4578
+intel471_2021-04-26_financial-cybercri | gold  5 draft  5 accepted  4 flagged  1 | F1 0.22 | calls 6 | tok 45810/8082
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 11 accepted 10 flagged  1 | F1 0.63 | calls 4 | tok 46271/9181
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  1 flagged  0 | F1 0.67 | calls 4 | tok 43175/3873
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 13 accepted 13 flagged  0 | F1 0.67 | calls 4 | tok 59060/9583
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  7 accepted  7 flagged  0 | F1 0.40 | calls 4 | tok 48949/6751
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft 10 accepted  9 flagged  1 | F1 0.84 | calls 6 | tok 52046/12651
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  6 accepted  6 flagged  0 | F1 0.55 | calls 5 | tok 46653/8897
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 12 accepted 11 flagged  1 | F1 0.53 | calls 4 | tok 60784/11814
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  7 accepted  7 flagged  0 | F1 0.62 | calls 4 | tok 43621/6645
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  8 accepted  7 flagged  1 | F1 0.55 | calls 6 | tok 58813/12020
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  3 accepted  3 flagged  0 | F1 0.80 | calls 4 | tok 49430/3542
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 17 accepted 17 flagged  0 | F1 0.67 | calls 5 | tok 74754/13529
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  6 accepted  6 flagged  0 | F1 0.71 | calls 4 | tok 47370/6680
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 13 accepted 13 flagged  0 | F1 0.67 | calls 4 | tok 47559/10542
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 17 accepted 15 flagged  2 | F1 0.40 | calls 6 | tok 61696/19536
+
+system3 / C1: mean parent F1 0.557 | draft mappings 137 | flagged 7 | tokens in/out 828396/147904
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 17:50:19.382000 74132 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6552.06it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  2 accepted  2 flagged  0 | F1 0.67 | calls 5 | tok 44193/4254
+intel471_2021-04-26_financial-cybercri | gold  5 draft  7 accepted  6 flagged  1 | F1 0.55 | calls 6 | tok 47131/8028
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 12 accepted 12 flagged  0 | F1 0.67 | calls 5 | tok 47763/11857
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  1 flagged  0 | F1 0.67 | calls 4 | tok 43140/3513
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 11 accepted 11 flagged  0 | F1 0.73 | calls 4 | tok 58343/10199
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  6 accepted  5 flagged  1 | F1 0.31 | calls 4 | tok 49360/7634
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft 11 accepted 10 flagged  1 | F1 0.80 | calls 5 | tok 50865/12002
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  5 accepted  5 flagged  0 | F1 0.60 | calls 4 | tok 45781/6535
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 18 accepted 18 flagged  0 | F1 0.56 | calls 6 | tok 64569/15152
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  7 accepted  7 flagged  0 | F1 0.62 | calls 4 | tok 44581/5981
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  9 accepted  8 flagged  1 | F1 0.73 | calls 5 | tok 59283/13399
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  4 accepted  4 flagged  0 | F1 0.80 | calls 4 | tok 49590/3882
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 14 accepted 14 flagged  0 | F1 0.74 | calls 5 | tok 74537/14740
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  7 accepted  7 flagged  0 | F1 0.80 | calls 4 | tok 48501/6231
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 11 accepted 11 flagged  0 | F1 0.64 | calls 4 | tok 47092/9811
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 12 accepted 12 flagged  0 | F1 0.37 | calls 4 | tok 55927/13481
+
+system3 / C1: mean parent F1 0.639 | draft mappings 137 | flagged 4 | tokens in/out 830656/146699
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 17:54:04.531000 74226 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7055.21it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  2 accepted  0 flagged  2 | F1 0.00 | calls 6 | tok 44090/6273
+intel471_2021-04-26_financial-cybercri | gold  5 draft  6 accepted  5 flagged  1 | F1 0.20 | calls 5 | tok 43917/7740
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 12 accepted  8 flagged  4 | F1 0.35 | calls 4 | tok 43987/9246
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  0 flagged  1 | F1 0.00 | calls 4 | tok 42107/3099
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 13 accepted 10 flagged  3 | F1 0.38 | calls 4 | tok 55999/9593
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  6 accepted  4 flagged  2 | F1 0.00 | calls 6 | tok 49064/8958
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft 10 accepted  6 flagged  4 | F1 0.50 | calls 6 | tok 49639/10689
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  6 accepted  5 flagged  1 | F1 0.40 | calls 4 | tok 44604/7886
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 12 accepted  6 flagged  4 | F1 0.13 | calls 4 | tok 57531/10846
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  7 accepted  6 flagged  1 | F1 0.50 | calls 4 | tok 43397/6420
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  8 accepted  5 flagged  2 | F1 0.44 | calls 5 | tok 56175/10229
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  4 accepted  2 flagged  1 | F1 0.40 | calls 4 | tok 48351/4335
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 21 accepted 17 flagged  4 | F1 0.40 | calls 4 | tok 70960/14079
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  7 accepted  5 flagged  2 | F1 0.62 | calls 4 | tok 45840/6139
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 14 accepted 10 flagged  4 | F1 0.40 | calls 4 | tok 44278/11044
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 17 accepted 13 flagged  4 | F1 0.34 | calls 4 | tok 54901/15272
+
+system3 / C2: mean parent F1 0.317 | draft mappings 146 | flagged 40 | tokens in/out 794840/141848
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 17:54:38.756000 74240 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7282.22it/s]
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  1 accepted  1 flagged  0 | F1 0.00 | calls 4 | tok 41759/4437
+intel471_2021-04-26_financial-cybercri | gold  5 draft  6 accepted  5 flagged  1 | F1 0.20 | calls 5 | tok 44096/7083
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 10 accepted  6 flagged  4 | F1 0.53 | calls 5 | tok 44490/9364
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  0 flagged  1 | F1 0.00 | calls 4 | tok 42452/3063
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 14 accepted 11 flagged  3 | F1 0.36 | calls 5 | tok 57736/10514
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  7 accepted  6 flagged  1 | F1 0.14 | calls 4 | tok 47033/8337
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft 10 accepted  6 flagged  4 | F1 0.50 | calls 6 | tok 50778/14325
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  7 accepted  7 flagged  0 | F1 0.33 | calls 4 | tok 45495/7666
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 11 accepted  7 flagged  3 | F1 0.12 | calls 4 | tok 57573/10606
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  7 accepted  6 flagged  1 | F1 0.50 | calls 4 | tok 43028/6119
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  9 accepted  6 flagged  3 | F1 0.40 | calls 6 | tok 58867/12523
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  3 accepted  1 flagged  1 | F1 0.50 | calls 4 | tok 48587/3237
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 18 accepted 14 flagged  4 | F1 0.44 | calls 4 | tok 69665/13745
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  6 accepted  4 flagged  2 | F1 0.50 | calls 4 | tok 45126/6608
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 14 accepted 11 flagged  3 | F1 0.38 | calls 4 | tok 44699/10565
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 17 accepted 13 flagged  3 | F1 0.34 | calls 4 | tok 53474/15293
+
+system3 / C2: mean parent F1 0.329 | draft mappings 141 | flagged 34 | tokens in/out 794858/143485
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 17:57:54.589000 74309 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5943.31it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  0 accepted  0 flagged  0 | F1 0.00 | calls 3 | tok 41296/2175
+intel471_2021-04-26_financial-cybercri | gold  5 draft  4 accepted  3 flagged  1 | F1 0.25 | calls 4 | tok 43193/6366
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 12 accepted  7 flagged  5 | F1 0.38 | calls 4 | tok 43952/8413
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  0 flagged  1 | F1 0.00 | calls 4 | tok 42126/3213
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 11 accepted  8 flagged  3 | F1 0.42 | calls 4 | tok 55390/9218
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  9 accepted  7 flagged  2 | F1 0.13 | calls 4 | tok 48244/7864
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft  8 accepted  6 flagged  2 | F1 0.50 | calls 5 | tok 47824/9243
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  5 accepted  5 flagged  0 | F1 0.40 | calls 4 | tok 44850/6269
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 16 accepted  8 flagged  5 | F1 0.24 | calls 6 | tok 60965/12987
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  6 accepted  6 flagged  0 | F1 0.50 | calls 4 | tok 43419/5719
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  9 accepted  6 flagged  2 | F1 0.44 | calls 5 | tok 56239/8785
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  5 accepted  2 flagged  2 | F1 0.40 | calls 4 | tok 48621/4645
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 15 accepted 11 flagged  4 | F1 0.48 | calls 6 | tok 72618/14557
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  6 accepted  4 flagged  2 | F1 0.50 | calls 4 | tok 45982/6407
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 12 accepted  8 flagged  4 | F1 0.33 | calls 4 | tok 43930/8691
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 15 accepted 13 flagged  2 | F1 0.28 | calls 4 | tok 54525/13639
+
+system3 / C2: mean parent F1 0.328 | draft mappings 134 | flagged 35 | tokens in/out 793174/128191
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 18:00:35.900000 74459 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5752.08it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  2 accepted  1 flagged  1 | F1 0.00 | calls 4 | tok 43227/4281
+intel471_2021-04-26_financial-cybercri | gold  5 draft  7 accepted  7 flagged  0 | F1 0.33 | calls 5 | tok 45595/8723
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 10 accepted  7 flagged  3 | F1 0.38 | calls 5 | tok 47991/10546
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  1 flagged  0 | F1 0.67 | calls 4 | tok 43331/3387
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 15 accepted 11 flagged  4 | F1 0.38 | calls 4 | tok 60374/10465
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  7 accepted  6 flagged  1 | F1 0.29 | calls 4 | tok 49992/8372
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft  8 accepted  3 flagged  5 | F1 0.46 | calls 6 | tok 52735/11469
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  6 accepted  5 flagged  1 | F1 0.40 | calls 4 | tok 46012/8749
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 14 accepted  6 flagged  5 | F1 0.12 | calls 6 | tok 65652/13825
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  6 accepted  5 flagged  1 | F1 0.36 | calls 4 | tok 44066/7119
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  7 accepted  4 flagged  2 | F1 0.50 | calls 5 | tok 58571/9837
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  4 accepted  1 flagged  1 | F1 0.50 | calls 4 | tok 49944/3840
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 19 accepted 13 flagged  6 | F1 0.23 | calls 5 | tok 81076/16227
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  6 accepted  4 flagged  2 | F1 0.50 | calls 4 | tok 48947/6298
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 12 accepted  7 flagged  5 | F1 0.33 | calls 4 | tok 49418/10398
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 16 accepted 11 flagged  4 | F1 0.22 | calls 4 | tok 59319/14004
+
+system3 / C3S: mean parent F1 0.355 | draft mappings 140 | flagged 41 | tokens in/out 846250/147540
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 18:01:01.011000 74488 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8608.80it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  1 accepted  1 flagged  0 | F1 0.00 | calls 4 | tok 42522/4136
+intel471_2021-04-26_financial-cybercri | gold  5 draft  6 accepted  5 flagged  1 | F1 0.40 | calls 4 | tok 44389/6854
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 14 accepted 11 flagged  3 | F1 0.40 | calls 4 | tok 48915/9805
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  1 flagged  0 | F1 0.67 | calls 4 | tok 43142/3114
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 12 accepted 11 flagged  1 | F1 0.55 | calls 4 | tok 59450/11268
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  5 accepted  4 flagged  1 | F1 0.17 | calls 5 | tok 50016/7264
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft 11 accepted  6 flagged  5 | F1 0.40 | calls 6 | tok 53389/12036
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  6 accepted  5 flagged  1 | F1 0.40 | calls 4 | tok 46425/7473
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 12 accepted  6 flagged  4 | F1 0.25 | calls 4 | tok 61638/11828
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  7 accepted  5 flagged  2 | F1 0.36 | calls 4 | tok 44587/6488
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft 12 accepted  8 flagged  3 | F1 0.33 | calls 6 | tok 60733/12376
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  4 accepted  1 flagged  1 | F1 0.50 | calls 4 | tok 50191/3901
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 17 accepted 11 flagged  6 | F1 0.24 | calls 6 | tok 77985/12989
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  6 accepted  4 flagged  2 | F1 0.50 | calls 4 | tok 48810/6025
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 13 accepted 13 flagged  0 | F1 0.67 | calls 4 | tok 49382/10869
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 17 accepted 12 flagged  4 | F1 0.21 | calls 4 | tok 59309/17849
+
+system3 / C3S: mean parent F1 0.378 | draft mappings 144 | flagged 34 | tokens in/out 840883/144275
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1105 18:03:56.895000 74626 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4956.42it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-04-19_china-cybercrime-b | gold  1 draft  2 accepted  0 flagged  2 | F1 0.00 | calls 6 | tok 45996/6270
+intel471_2021-04-26_financial-cybercri | gold  5 draft  7 accepted  6 flagged  1 | F1 0.36 | calls 5 | tok 46470/8347
+intel471_2021-05-10_darkside-ransomwar | gold  9 draft 11 accepted  8 flagged  3 | F1 0.47 | calls 5 | tok 48383/10668
+intel471_2021-05-14_darkside-ransomwar | gold  2 draft  1 accepted  1 flagged  0 | F1 0.67 | calls 4 | tok 43398/3288
+lab52_2020-05-14_the-energy-reserves-i | gold 11 draft 10 accepted 10 flagged  0 | F1 0.67 | calls 4 | tok 58996/9931
+lab52_2020-06-02_mustang-panda-recent- | gold  8 draft  5 accepted  4 flagged  1 | F1 0.17 | calls 4 | tok 49505/8090
+lab52_2020-06-09_recent-fk-undead-root | gold 10 draft  9 accepted  4 flagged  5 | F1 0.43 | calls 6 | tok 52901/11478
+proofpoint_2021-09-29_ta544-targets-it | gold  5 draft  6 accepted  5 flagged  1 | F1 0.40 | calls 5 | tok 47861/6740
+proofpoint_2021-10-19_whatta-ta-ta505- | gold 10 draft 12 accepted  6 flagged  4 | F1 0.12 | calls 5 | tok 63121/13235
+proofpoint_2021-10-20_ta551-uses-slive | gold  6 draft  6 accepted  5 flagged  1 | F1 0.36 | calls 4 | tok 44302/6127
+proofpoint_2021-10-27_new-threat-actor | gold  4 draft  5 accepted  3 flagged  2 | F1 0.57 | calls 4 | tok 56661/8444
+quoteintelligence_2021-01-27_supply-ch | gold  3 draft  5 accepted  2 flagged  1 | F1 0.40 | calls 4 | tok 50408/4955
+zscaler_2021-05-21_threat-actors-distr | gold 14 draft 12 accepted  6 flagged  6 | F1 0.32 | calls 4 | tok 75068/12728
+zscaler_2021-07-04_coverage-advisory-k | gold  8 draft  6 accepted  4 flagged  2 | F1 0.50 | calls 4 | tok 48973/6185
+zscaler_2021-07-12_threatlabz-june-202 | gold 11 draft 13 accepted  8 flagged  5 | F1 0.32 | calls 4 | tok 49282/9858
+zscaler_2021-07-14_targeted-attack-gov | gold 16 draft 17 accepted 12 flagged  4 | F1 0.21 | calls 4 | tok 59358/11627
+
+system3 / C3S: mean parent F1 0.373 | draft mappings 127 | flagged 38 | tokens in/out 840683/137971
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+ALL DONE
