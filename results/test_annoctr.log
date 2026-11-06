@@ -1,0 +1,275 @@
+W1106 12:34:32.443000 89563 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5752.31it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-07-14_how-cybercriminals-c | gold  5 pred  5 | F1 0.20 | planted 0/0 offered | tok 20062/1728 (cached)
+intel471_2021-07-28_ransomware-as-a-serv | gold  6 pred  4 | F1 0.60 | planted 0/0 offered | tok 21398/2020 (cached)
+intel471_2021-08-18_information-stealer- | gold  6 pred  6 | F1 0.17 | planted 0/0 offered | tok 19663/2978 (cached)
+intel471_2021-08-23_shinyhunters-data-br | gold 13 pred 14 | F1 0.96 | planted 0/0 offered | tok 19780/3531 (cached)
+intel471_2021-09-09_groove-gang-ransomwa | gold 19 pred  7 | F1 0.54 | planted 0/0 offered | tok 25141/1584 (cached)
+intel471_2021-09-30_public-sector-cybers | gold  5 pred  5 | F1 0.60 | planted 0/0 offered | tok 19229/2092 (cached)
+intel471_2021-11-02_shipping-companies-r | gold  4 pred  3 | F1 0.29 | planted 0/0 offered | tok 18866/1504 (cached)
+intel471_2021-12-09_emotet-returns-decem | gold 13 pred 14 | F1 0.56 | planted 0/0 offered | tok 24006/4019 (cached)
+lab52_2020-08-26_a-twisted-malware-infec | gold 15 pred 14 | F1 0.79 | planted 0/0 offered | tok 22599/3989 (cached)
+lab52_2021-04-29_chimera-apt-updates-on- | gold  6 pred  7 | F1 0.62 | planted 0/0 offered | tok 21734/2516 (cached)
+lab52_2021-05-17_literature-lover-target | gold  6 pred 11 | F1 0.62 | planted 0/0 offered | tok 23006/3625 (cached)
+lab52_2021-07-05_quick-review-of-babuk-r | gold  1 pred  1 | F1 1.00 | planted 0/0 offered | tok 20968/1137 (cached)
+lab52_2022-01-10_tokyox-dll-side-loading | gold  8 pred  6 | F1 0.57 | planted 0/0 offered | tok 21915/2106 (cached)
+lab52_2022-01-12_tokyox-dll-side-loading | gold 10 pred  9 | F1 0.63 | planted 0/0 offered | tok 22031/2758 (cached)
+lab52_2022-01-24_new-transparentribe-ope | gold 12 pred  7 | F1 0.56 | planted 0/0 offered | tok 22802/2586 (cached)
+proofpoint_2021-10-28_ta575-uses-squid-g | gold  4 pred  4 | F1 0.50 | planted 0/0 offered | tok 20094/1740 (cached)
+proofpoint_2021-11-30_high-volume-german | gold  6 pred  7 | F1 0.62 | planted 0/0 offered | tok 20664/2545 (cached)
+proofpoint_2021-12-07_university-targete | gold  6 pred  7 | F1 0.67 | planted 0/0 offered | tok 21367/2503 (cached)
+proofpoint_2021-12-09_holiday-feelin-ta5 | gold  6 pred  4 | F1 0.40 | planted 0/0 offered | tok 21294/1730 (cached)
+proofpoint_2021-12-13_tinynuke-banking-m | gold 10 pred 11 | F1 0.48 | planted 0/0 offered | tok 23598/3342 (cached)
+proofpoint_2022-01-27_oivavoii-active-ma | gold  4 pred  7 | F1 0.73 | planted 0/0 offered | tok 20373/2672 (cached)
+proofpoint_2022-02-03_mfa-psa-oh-my      | gold 10 pred  8 | F1 0.56 | planted 0/0 offered | tok 21437/2610 (cached)
+quoteintelligence_2021-02-16_dns-over-ht | gold  3 pred  4 | F1 0.00 | planted 0/0 offered | tok 20935/2172 (cached)
+quoteintelligence_2021-04-28_us-sanction | gold  2 pred  3 | F1 0.80 | planted 0/0 offered | tok 20933/1276 (cached)
+quoteintelligence_2021-05-20_how-the-dem | gold  5 pred  1 | F1 0.33 | planted 0/0 offered | tok 20976/656 (cached)
+quoteintelligence_2021-06-30_daily-opera | gold 34 pred 16 | F1 0.54 | planted 0/0 offered | tok 25238/4526 (cached)
+zscaler_2021-09-09_cloudfall-targets-res | gold 11 pred 12 | F1 0.70 | planted 0/0 offered | tok 27040/4196 (cached)
+zscaler_2021-09-28_squirrelwaffle-new-lo | gold 16 pred 16 | F1 0.83 | planted 0/0 offered | tok 27699/5423 (cached)
+zscaler_2021-10-08_new-trickbot-and-baza | gold 15 pred 10 | F1 0.67 | planted 0/0 offered | tok 22223/3102 (cached)
+zscaler_2021-10-15_atomsilo-ransomware-e | gold  9 pred  6 | F1 0.80 | planted 0/0 offered | tok 19452/2184 (cached)
+zscaler_2021-10-22_new-multiloginbot-phi | gold 21 pred 13 | F1 0.65 | planted 0/0 offered | tok 22760/3782 (cached)
+zscaler_2021-11-05_spike-danabot-malware | gold 16 pred  5 | F1 0.48 | planted 0/0 offered | tok 21577/1749 (cached)
+zscaler_2021-11-16_return-emotet-malware | gold 15 pred  6 | F1 0.57 | planted 0/0 offered | tok 21365/2771 (cached)
+
+standard / C1: mean parent F1 0.576 | planted cases offered 0 of 0 | tokens in/out 722225/87152
+parse failures: 0 | cut-off calls: 0
+W1106 12:35:13.676000 89608 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6651.05it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-07-14_how-cybercriminals-c | gold  5 pred  4 | F1 0.22 | planted 0/0 offered | tok 41988/5586 (cached)
+intel471_2021-07-28_ransomware-as-a-serv | gold  6 pred  4 | F1 0.60 | planted 0/0 offered | tok 45647/4954 (cached)
+intel471_2021-08-18_information-stealer- | gold  6 pred  7 | F1 0.31 | planted 0/0 offered | tok 42756/7189 (cached)
+intel471_2021-08-23_shinyhunters-data-br | gold 13 pred 10 | F1 0.87 | planted 0/0 offered | tok 41692/8167 (cached)
+intel471_2021-09-09_groove-gang-ransomwa | gold 19 pred 12 | F1 0.77 | planted 0/0 offered | tok 59005/7940 (cached)
+intel471_2021-09-30_public-sector-cybers | gold  5 pred  3 | F1 0.75 | planted 0/0 offered | tok 40930/3770 (cached)
+intel471_2021-11-02_shipping-companies-r | gold  4 pred  4 | F1 0.25 | planted 0/0 offered | tok 40608/3872 (cached)
+intel471_2021-12-09_emotet-returns-decem | gold 13 pred 17 | F1 0.59 | planted 0/0 offered | tok 53071/10469 (cached)
+lab52_2020-08-26_a-twisted-malware-infec | gold 15 pred 17 | F1 0.84 | planted 0/0 offered | tok 47911/10313 (cached)
+lab52_2021-04-29_chimera-apt-updates-on- | gold  6 pred  9 | F1 0.53 | planted 0/0 offered | tok 46853/6047 (cached)
+lab52_2021-05-17_literature-lover-target | gold  6 pred 16 | F1 0.60 | planted 0/0 offered | tok 48402/9547 (cached)
+lab52_2021-07-05_quick-review-of-babuk-r | gold  1 pred  1 | F1 1.00 | planted 0/0 offered | tok 43335/3057 (cached)
+lab52_2022-01-10_tokyox-dll-side-loading | gold  8 pred  5 | F1 0.62 | planted 0/0 offered | tok 47613/5339 (cached)
+lab52_2022-01-12_tokyox-dll-side-loading | gold 10 pred  8 | F1 0.78 | planted 0/0 offered | tok 45851/6906 (cached)
+lab52_2022-01-24_new-transparentribe-ope | gold 12 pred  8 | F1 0.70 | planted 0/0 offered | tok 48538/5496 (cached)
+proofpoint_2021-10-28_ta575-uses-squid-g | gold  4 pred  4 | F1 0.75 | planted 0/0 offered | tok 41564/3480 (cached)
+proofpoint_2021-11-30_high-volume-german | gold  6 pred  7 | F1 0.62 | planted 0/0 offered | tok 43606/4939 (cached)
+proofpoint_2021-12-07_university-targete | gold  6 pred  8 | F1 0.92 | planted 0/0 offered | tok 45191/7000 (cached)
+proofpoint_2021-12-09_holiday-feelin-ta5 | gold  6 pred  6 | F1 0.36 | planted 0/0 offered | tok 44779/4903 (cached)
+proofpoint_2021-12-13_tinynuke-banking-m | gold 10 pred 10 | F1 0.50 | planted 0/0 offered | tok 50027/9548 (cached)
+proofpoint_2022-01-27_oivavoii-active-ma | gold  4 pred  7 | F1 0.73 | planted 0/0 offered | tok 43528/5646 (cached)
+proofpoint_2022-02-03_mfa-psa-oh-my      | gold 10 pred 11 | F1 0.38 | planted 0/0 offered | tok 45817/8626 (cached)
+quoteintelligence_2021-02-16_dns-over-ht | gold  3 pred  4 | F1 0.00 | planted 0/0 offered | tok 45187/4715 (cached)
+quoteintelligence_2021-04-28_us-sanction | gold  2 pred  3 | F1 0.80 | planted 0/0 offered | tok 45559/4461 (cached)
+quoteintelligence_2021-05-20_how-the-dem | gold  5 pred  1 | F1 0.33 | planted 0/0 offered | tok 45310/2700 (cached)
+quoteintelligence_2021-06-30_daily-opera | gold 34 pred 27 | F1 0.75 | planted 0/0 offered | tok 56639/17485 (cached)
+zscaler_2021-09-09_cloudfall-targets-res | gold 11 pred 10 | F1 0.76 | planted 0/0 offered | tok 61181/8929 (cached)
+zscaler_2021-09-28_squirrelwaffle-new-lo | gold 16 pred 12 | F1 0.62 | planted 0/0 offered | tok 63882/12261 (cached)
+zscaler_2021-10-08_new-trickbot-and-baza | gold 15 pred 12 | F1 0.69 | planted 0/0 offered | tok 48082/8998 (cached)
+zscaler_2021-10-15_atomsilo-ransomware-e | gold  9 pred  7 | F1 0.88 | planted 0/0 offered | tok 41695/5655 (cached)
+zscaler_2021-10-22_new-multiloginbot-phi | gold 21 pred 10 | F1 0.52 | planted 0/0 offered | tok 48467/7689 (cached)
+zscaler_2021-11-05_spike-danabot-malware | gold 16 pred 12 | F1 0.71 | planted 0/0 offered | tok 48119/7263 (cached)
+zscaler_2021-11-16_return-emotet-malware | gold 15 pred 15 | F1 0.87 | planted 0/0 offered | tok 44814/8448 (cached)
+
+agentic / C1: mean parent F1 0.625 | planted cases offered 0 of 0 | tokens in/out 1557647/231398
+parse failures: 0 | cut-off calls: 0
+W1106 12:36:03.014000 89634 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6371.65it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-07-14_how-cybercriminals | gold  5 draft  4 accepted  4 flagged  0 | F1 0.22 | calls 4 | tok 43555/7192
+intel471_2021-07-28_ransomware-as-a-se | gold  6 draft  4 accepted  4 flagged  0 | F1 0.60 | calls 4 | tok 47425/6156
+intel471_2021-08-18_information-steale | gold  6 draft  7 accepted  6 flagged  1 | F1 0.17 | calls 4 | tok 44972/9196
+intel471_2021-08-23_shinyhunters-data- | gold 13 draft 10 accepted  7 flagged  3 | F1 0.70 | calls 6 | tok 50844/16158
+intel471_2021-09-09_groove-gang-ransom | gold 19 draft 12 accepted 12 flagged  0 | F1 0.77 | calls 4 | tok 63062/10743
+intel471_2021-09-30_public-sector-cybe | gold  5 draft  3 accepted  3 flagged  0 | F1 0.75 | calls 4 | tok 42480/4752
+intel471_2021-11-02_shipping-companies | gold  4 draft  4 accepted  4 flagged  0 | F1 0.25 | calls 4 | tok 42397/5284
+intel471_2021-12-09_emotet-returns-dec | gold 13 draft 17 accepted 16 flagged  1 | F1 0.62 | calls 5 | tok 58410/14789
+lab52_2020-08-26_a-twisted-malware-inf | gold 15 draft 17 accepted 17 flagged  0 | F1 0.84 | calls 4 | tok 53523/13998
+lab52_2021-04-29_chimera-apt-updates-o | gold  6 draft  9 accepted  9 flagged  0 | F1 0.53 | calls 5 | tok 50639/8571
+lab52_2021-05-17_literature-lover-targ | gold  6 draft 16 accepted 16 flagged  0 | F1 0.60 | calls 4 | tok 53562/13204
+lab52_2021-07-05_quick-review-of-babuk | gold  1 draft  1 accepted  1 flagged  0 | F1 1.00 | calls 4 | tok 44099/3373
+lab52_2022-01-10_tokyox-dll-side-loadi | gold  8 draft  5 accepted  5 flagged  0 | F1 0.62 | calls 6 | tok 51902/8156
+lab52_2022-01-12_tokyox-dll-side-loadi | gold 10 draft  8 accepted  8 flagged  0 | F1 0.78 | calls 4 | tok 48830/8844
+lab52_2022-01-24_new-transparentribe-o | gold 12 draft  8 accepted  7 flagged  1 | F1 0.63 | calls 6 | tok 53264/8651
+proofpoint_2021-10-28_ta575-uses-squid | gold  4 draft  4 accepted  4 flagged  0 | F1 0.75 | calls 4 | tok 43259/4425
+proofpoint_2021-11-30_high-volume-germ | gold  6 draft  7 accepted  7 flagged  0 | F1 0.62 | calls 5 | tok 47305/7974
+proofpoint_2021-12-07_university-targe | gold  6 draft  8 accepted  7 flagged  1 | F1 0.83 | calls 4 | tok 47931/9420
+proofpoint_2021-12-09_holiday-feelin-t | gold  6 draft  6 accepted  6 flagged  0 | F1 0.36 | calls 4 | tok 46847/6523
+proofpoint_2021-12-13_tinynuke-banking | gold 10 draft 10 accepted 10 flagged  0 | F1 0.50 | calls 6 | tok 55984/13788
+proofpoint_2022-01-27_oivavoii-active- | gold  4 draft  7 accepted  7 flagged  0 | F1 0.73 | calls 4 | tok 46013/7759
+proofpoint_2022-02-03_mfa-psa-oh-my    | gold 10 draft 11 accepted 11 flagged  0 | F1 0.38 | calls 6 | tok 52425/13655
+quoteintelligence_2021-02-16_dns-over- | gold  3 draft  4 accepted  4 flagged  0 | F1 0.00 | calls 5 | tok 47788/7087
+quoteintelligence_2021-04-28_us-sancti | gold  2 draft  3 accepted  3 flagged  0 | F1 0.80 | calls 4 | tok 46952/5461
+quoteintelligence_2021-05-20_how-the-d | gold  5 draft  1 accepted  1 flagged  0 | F1 0.33 | calls 4 | tok 45999/2826
+quoteintelligence_2021-06-30_daily-ope | gold 34 draft 27 accepted 24 flagged  2 | F1 0.70 | calls 5 | tok 65641/24175
+zscaler_2021-09-09_cloudfall-targets-r | gold 11 draft 10 accepted 10 flagged  0 | F1 0.76 | calls 4 | tok 64911/11062
+zscaler_2021-09-28_squirrelwaffle-new- | gold 16 draft 12 accepted 12 flagged  0 | F1 0.62 | calls 4 | tok 67232/14540
+zscaler_2021-10-08_new-trickbot-and-ba | gold 15 draft 12 accepted 12 flagged  0 | F1 0.69 | calls 5 | tok 53234/12900
+zscaler_2021-10-15_atomsilo-ransomware | gold  9 draft  7 accepted  6 flagged  1 | F1 0.80 | calls 4 | tok 44235/7756
+zscaler_2021-10-22_new-multiloginbot-p | gold 21 draft 10 accepted 10 flagged  0 | F1 0.52 | calls 4 | tok 51971/10161
+zscaler_2021-11-05_spike-danabot-malwa | gold 16 draft 12 accepted 12 flagged  0 | F1 0.71 | calls 5 | tok 53529/11321
+zscaler_2021-11-16_return-emotet-malwa | gold 15 draft 15 accepted 14 flagged  1 | F1 0.83 | calls 4 | tok 49471/12122
+
+system3 / C1: mean parent F1 0.606 | draft mappings 291 | flagged 11 | tokens in/out 1679691/322022
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1106 12:36:48.822000 89649 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8615.38it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-07-14_how-cybercriminals-c | gold  5 pred  5 | F1 0.20 | planted 0/0 offered | tok 20062/2445 (cached)
+intel471_2021-07-28_ransomware-as-a-serv | gold  6 pred  5 | F1 0.55 | planted 0/0 offered | tok 21398/2968 (cached)
+intel471_2021-08-18_information-stealer- | gold  6 pred  6 | F1 0.17 | planted 0/0 offered | tok 19663/2545 (cached)
+intel471_2021-08-23_shinyhunters-data-br | gold 13 pred 13 | F1 0.96 | planted 0/0 offered | tok 19780/3701 (cached)
+intel471_2021-09-09_groove-gang-ransomwa | gold 19 pred  8 | F1 0.59 | planted 0/0 offered | tok 25141/2310 (cached)
+intel471_2021-09-30_public-sector-cybers | gold  5 pred  4 | F1 0.67 | planted 0/0 offered | tok 19229/2045 (cached)
+intel471_2021-11-02_shipping-companies-r | gold  4 pred  4 | F1 0.25 | planted 0/0 offered | tok 18866/1815 (cached)
+intel471_2021-12-09_emotet-returns-decem | gold 13 pred 16 | F1 0.59 | planted 0/0 offered | tok 24006/4869 (cached)
+lab52_2020-08-26_a-twisted-malware-infec | gold 15 pred 15 | F1 0.76 | planted 0/0 offered | tok 22599/5396 (cached)
+lab52_2021-04-29_chimera-apt-updates-on- | gold  6 pred  9 | F1 0.67 | planted 0/0 offered | tok 21734/3083 (cached)
+lab52_2021-05-17_literature-lover-target | gold  6 pred 10 | F1 0.62 | planted 0/0 offered | tok 23006/3530 (cached)
+lab52_2021-07-05_quick-review-of-babuk-r | gold  1 pred  1 | F1 1.00 | planted 0/0 offered | tok 20968/1095 (cached)
+lab52_2022-01-10_tokyox-dll-side-loading | gold  8 pred  7 | F1 0.67 | planted 0/0 offered | tok 21915/2205 (cached)
+lab52_2022-01-12_tokyox-dll-side-loading | gold 10 pred  8 | F1 0.56 | planted 0/0 offered | tok 22031/2033 (cached)
+lab52_2022-01-24_new-transparentribe-ope | gold 12 pred  6 | F1 0.44 | planted 0/0 offered | tok 22802/2737 (cached)
+proofpoint_2021-10-28_ta575-uses-squid-g | gold  4 pred  5 | F1 0.44 | planted 0/0 offered | tok 20094/1828 (cached)
+proofpoint_2021-11-30_high-volume-german | gold  6 pred  7 | F1 0.62 | planted 0/0 offered | tok 20664/2274 (cached)
+proofpoint_2021-12-07_university-targete | gold  6 pred  7 | F1 0.67 | planted 0/0 offered | tok 21367/2836 (cached)
+proofpoint_2021-12-09_holiday-feelin-ta5 | gold  6 pred  5 | F1 0.40 | planted 0/0 offered | tok 21294/1858 (cached)
+proofpoint_2021-12-13_tinynuke-banking-m | gold 10 pred 10 | F1 0.50 | planted 0/0 offered | tok 23598/3629 (cached)
+proofpoint_2022-01-27_oivavoii-active-ma | gold  4 pred 10 | F1 0.57 | planted 0/0 offered | tok 20373/2764 (cached)
+proofpoint_2022-02-03_mfa-psa-oh-my      | gold 10 pred  6 | F1 0.37 | planted 0/0 offered | tok 21437/3104 (cached)
+quoteintelligence_2021-02-16_dns-over-ht | gold  3 pred  4 | F1 0.00 | planted 0/0 offered | tok 20935/2102 (cached)
+quoteintelligence_2021-04-28_us-sanction | gold  2 pred  3 | F1 0.80 | planted 0/0 offered | tok 20933/1358 (cached)
+quoteintelligence_2021-05-20_how-the-dem | gold  5 pred  1 | F1 0.33 | planted 0/0 offered | tok 20976/1247 (cached)
+quoteintelligence_2021-06-30_daily-opera | gold 34 pred 16 | F1 0.50 | planted 0/0 offered | tok 25238/5307 (cached)
+zscaler_2021-09-09_cloudfall-targets-res | gold 11 pred 12 | F1 0.70 | planted 0/0 offered | tok 27040/3548 (cached)
+zscaler_2021-09-28_squirrelwaffle-new-lo | gold 16 pred 13 | F1 0.74 | planted 0/0 offered | tok 27699/4950 (cached)
+zscaler_2021-10-08_new-trickbot-and-baza | gold 15 pred  9 | F1 0.58 | planted 0/0 offered | tok 22223/3184 (cached)
+zscaler_2021-10-15_atomsilo-ransomware-e | gold  9 pred  6 | F1 0.80 | planted 0/0 offered | tok 19452/2280 (cached)
+zscaler_2021-10-22_new-multiloginbot-phi | gold 21 pred 11 | F1 0.62 | planted 0/0 offered | tok 22760/4351 (cached)
+zscaler_2021-11-05_spike-danabot-malware | gold 16 pred  5 | F1 0.48 | planted 0/0 offered | tok 21577/2185 (cached)
+zscaler_2021-11-16_return-emotet-malware | gold 15 pred  6 | F1 0.48 | planted 0/0 offered | tok 21365/2326 (cached)
+
+standard / C1: mean parent F1 0.554 | planted cases offered 0 of 0 | tokens in/out 722225/93908
+parse failures: 0 | cut-off calls: 0
+W1106 12:37:21.285000 89655 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5672.72it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-07-14_how-cybercriminals-c | gold  5 pred  5 | F1 0.20 | planted 0/0 offered | tok 42300/5447 (cached)
+intel471_2021-07-28_ransomware-as-a-serv | gold  6 pred  5 | F1 0.55 | planted 0/0 offered | tok 45122/5433 (cached)
+intel471_2021-08-18_information-stealer- | gold  6 pred  7 | F1 0.31 | planted 0/0 offered | tok 42993/5784 (cached)
+intel471_2021-08-23_shinyhunters-data-br | gold 13 pred 14 | F1 0.88 | planted 0/0 offered | tok 41541/8319 (cached)
+intel471_2021-09-09_groove-gang-ransomwa | gold 19 pred 11 | F1 0.73 | planted 0/0 offered | tok 58402/7184 (cached)
+intel471_2021-09-30_public-sector-cybers | gold  5 pred  3 | F1 0.75 | planted 0/0 offered | tok 41273/3572 (cached)
+intel471_2021-11-02_shipping-companies-r | gold  4 pred  5 | F1 0.22 | planted 0/0 offered | tok 40733/4812 (cached)
+intel471_2021-12-09_emotet-returns-decem | gold 13 pred 17 | F1 0.64 | planted 0/0 offered | tok 52534/11001 (cached)
+lab52_2020-08-26_a-twisted-malware-infec | gold 15 pred 16 | F1 0.84 | planted 0/0 offered | tok 48207/9770 (cached)
+lab52_2021-04-29_chimera-apt-updates-on- | gold  6 pred 10 | F1 0.62 | planted 0/0 offered | tok 46744/6514 (cached)
+lab52_2021-05-17_literature-lover-target | gold  6 pred 15 | F1 0.53 | planted 0/0 offered | tok 47617/10499 (cached)
+lab52_2021-07-05_quick-review-of-babuk-r | gold  1 pred  1 | F1 1.00 | planted 0/0 offered | tok 43682/3117 (cached)
+lab52_2022-01-10_tokyox-dll-side-loading | gold  8 pred  6 | F1 0.57 | planted 0/0 offered | tok 48215/4731 (cached)
+lab52_2022-01-12_tokyox-dll-side-loading | gold 10 pred  9 | F1 0.63 | planted 0/0 offered | tok 46204/6556 (cached)
+lab52_2022-01-24_new-transparentribe-ope | gold 12 pred 10 | F1 0.67 | planted 0/0 offered | tok 48359/6794 (cached)
+proofpoint_2021-10-28_ta575-uses-squid-g | gold  4 pred  5 | F1 0.67 | planted 0/0 offered | tok 41611/4126 (cached)
+proofpoint_2021-11-30_high-volume-german | gold  6 pred  7 | F1 0.62 | planted 0/0 offered | tok 43330/5965 (cached)
+proofpoint_2021-12-07_university-targete | gold  6 pred  6 | F1 0.91 | planted 0/0 offered | tok 45116/7105 (cached)
+proofpoint_2021-12-09_holiday-feelin-ta5 | gold  6 pred  7 | F1 0.50 | planted 0/0 offered | tok 44069/5699 (cached)
+proofpoint_2021-12-13_tinynuke-banking-m | gold 10 pred  9 | F1 0.42 | planted 0/0 offered | tok 50945/8072 (cached)
+proofpoint_2022-01-27_oivavoii-active-ma | gold  4 pred  6 | F1 0.60 | planted 0/0 offered | tok 43018/6338 (cached)
+proofpoint_2022-02-03_mfa-psa-oh-my      | gold 10 pred  8 | F1 0.44 | planted 0/0 offered | tok 46409/8033 (cached)
+quoteintelligence_2021-02-16_dns-over-ht | gold  3 pred  4 | F1 0.00 | planted 0/0 offered | tok 44675/4169 (cached)
+quoteintelligence_2021-04-28_us-sanction | gold  2 pred  5 | F1 0.67 | planted 0/0 offered | tok 44284/4830 (cached)
+quoteintelligence_2021-05-20_how-the-dem | gold  5 pred  1 | F1 0.33 | planted 0/0 offered | tok 44824/2323 (cached)
+quoteintelligence_2021-06-30_daily-opera | gold 34 pred 26 | F1 0.83 | planted 0/0 offered | tok 56520/14245 (cached)
+zscaler_2021-09-09_cloudfall-targets-res | gold 11 pred 11 | F1 0.82 | planted 0/0 offered | tok 62084/10459 (cached)
+zscaler_2021-09-28_squirrelwaffle-new-lo | gold 16 pred 14 | F1 0.64 | planted 0/0 offered | tok 64010/12643 (cached)
+zscaler_2021-10-08_new-trickbot-and-baza | gold 15 pred 12 | F1 0.77 | planted 0/0 offered | tok 48300/8628 (cached)
+zscaler_2021-10-15_atomsilo-ransomware-e | gold  9 pred  7 | F1 0.88 | planted 0/0 offered | tok 41963/4737 (cached)
+zscaler_2021-10-22_new-multiloginbot-phi | gold 21 pred 10 | F1 0.52 | planted 0/0 offered | tok 48494/6269 (cached)
+zscaler_2021-11-05_spike-danabot-malware | gold 16 pred  4 | F1 0.40 | planted 0/0 offered | tok 46883/5361 (cached)
+zscaler_2021-11-16_return-emotet-malware | gold 15 pred 16 | F1 0.87 | planted 0/0 offered | tok 46022/7764 (cached)
+
+agentic / C1: mean parent F1 0.607 | planted cases offered 0 of 0 | tokens in/out 1556483/226299
+parse failures: 0 | cut-off calls: 0
+W1106 12:38:08.454000 89676 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6137.25it/s]
+intel471_2021-07-14_how-cybercriminals | gold  5 draft  5 accepted  5 flagged  0 | F1 0.20 | calls 6 | tok 46524/8203
+intel471_2021-07-28_ransomware-as-a-se | gold  6 draft  5 accepted  5 flagged  0 | F1 0.55 | calls 5 | tok 48110/7610
+intel471_2021-08-18_information-steale | gold  6 draft  7 accepted  6 flagged  1 | F1 0.17 | calls 4 | tok 45247/7470
+intel471_2021-08-23_shinyhunters-data- | gold 13 draft 14 accepted  8 flagged  5 | F1 0.60 | calls 6 | tok 49896/14336
+intel471_2021-09-09_groove-gang-ransom | gold 19 draft 11 accepted 11 flagged  0 | F1 0.73 | calls 5 | tok 62939/10167
+intel471_2021-09-30_public-sector-cybe | gold  5 draft  3 accepted  3 flagged  0 | F1 0.75 | calls 4 | tok 42787/4565
+intel471_2021-11-02_shipping-companies | gold  4 draft  5 accepted  5 flagged  0 | F1 0.22 | calls 5 | tok 43788/7068
+intel471_2021-12-09_emotet-returns-dec | gold 13 draft 17 accepted 17 flagged  0 | F1 0.64 | calls 5 | tok 57978/15049
+lab52_2020-08-26_a-twisted-malware-inf | gold 15 draft 16 accepted 15 flagged  1 | F1 0.80 | calls 4 | tok 53775/13434
+lab52_2021-04-29_chimera-apt-updates-o | gold  6 draft 10 accepted  9 flagged  1 | F1 0.53 | calls 6 | tok 52676/11014
+lab52_2021-05-17_literature-lover-targ | gold  6 draft 15 accepted 15 flagged  0 | F1 0.53 | calls 4 | tok 52360/13678
+lab52_2021-07-05_quick-review-of-babuk | gold  1 draft  1 accepted  1 flagged  0 | F1 1.00 | calls 4 | tok 44449/3247
+lab52_2022-01-10_tokyox-dll-side-loadi | gold  8 draft  6 accepted  6 flagged  0 | F1 0.57 | calls 6 | tok 52821/7667
+lab52_2022-01-12_tokyox-dll-side-loadi | gold 10 draft  9 accepted  9 flagged  0 | F1 0.63 | calls 5 | tok 50535/9544
+lab52_2022-01-24_new-transparentribe-o | gold 12 draft 10 accepted 10 flagged  0 | F1 0.67 | calls 5 | tok 52827/9995
+proofpoint_2021-10-28_ta575-uses-squid | gold  4 draft  5 accepted  5 flagged  0 | F1 0.67 | calls 5 | tok 44535/6444
+proofpoint_2021-11-30_high-volume-germ | gold  6 draft  7 accepted  7 flagged  0 | F1 0.62 | calls 5 | tok 47045/8602
+proofpoint_2021-12-07_university-targe | gold  6 draft  6 accepted  4 flagged  2 | F1 0.67 | calls 4 | tok 47173/9164
+proofpoint_2021-12-09_holiday-feelin-t | gold  6 draft  7 accepted  6 flagged  1 | F1 0.55 | calls 4 | tok 46438/7545
+proofpoint_2021-12-13_tinynuke-banking | gold 10 draft  9 accepted  8 flagged  1 | F1 0.44 | calls 6 | tok 56650/12361
+proofpoint_2022-01-27_oivavoii-active- | gold  4 draft  6 accepted  5 flagged  1 | F1 0.67 | calls 6 | tok 47167/9780
+proofpoint_2022-02-03_mfa-psa-oh-my    | gold 10 draft  8 accepted  8 flagged  0 | F1 0.44 | calls 5 | tok 50247/11040
+quoteintelligence_2021-02-16_dns-over- | gold  3 draft  4 accepted  4 flagged  0 | F1 0.00 | calls 4 | tok 46304/5778
+quoteintelligence_2021-04-28_us-sancti | gold  2 draft  5 accepted  5 flagged  0 | F1 0.67 | calls 4 | tok 46011/5947
+quoteintelligence_2021-05-20_how-the-d | gold  5 draft  1 accepted  1 flagged  0 | F1 0.33 | calls 4 | tok 45513/2450
+quoteintelligence_2021-06-30_daily-ope | gold 34 draft 26 accepted 24 flagged  2 | F1 0.79 | calls 4 | tok 65109/20495
+zscaler_2021-09-09_cloudfall-targets-r | gold 11 draft 11 accepted 11 flagged  0 | F1 0.82 | calls 4 | tok 66091/12790
+zscaler_2021-09-28_squirrelwaffle-new- | gold 16 draft 14 accepted 14 flagged  0 | F1 0.64 | calls 4 | tok 68094/16266
+zscaler_2021-10-08_new-trickbot-and-ba | gold 15 draft 12 accepted 12 flagged  0 | F1 0.77 | calls 5 | tok 53497/12426
+zscaler_2021-10-15_atomsilo-ransomware | gold  9 draft  7 accepted  6 flagged  1 | F1 0.80 | calls 4 | tok 44563/6721
+zscaler_2021-10-22_new-multiloginbot-p | gold 21 draft 10 accepted 10 flagged  0 | F1 0.52 | calls 4 | tok 52011/8757
+zscaler_2021-11-05_spike-danabot-malwa | gold 16 draft  4 accepted  4 flagged  0 | F1 0.40 | calls 5 | tok 49485/6842
+zscaler_2021-11-16_return-emotet-malwa | gold 15 draft 16 accepted 15 flagged  1 | F1 0.83 | calls 4 | tok 50550/11153
+
+system3 / C1: mean parent F1 0.582 | draft mappings 292 | flagged 17 | tokens in/out 1683195/317608
+parse failures: 0 | evaluator parse failures: 0 | cut-off calls: 0
+W1106 12:45:50.609000 89808 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9169.24it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+intel471_2021-07-14_how-cybercriminals-c | gold  5 pred  4 | F1 0.22 | planted 0/0 offered | tok 20062/2025
+intel471_2021-07-28_ransomware-as-a-serv | gold  6 pred  5 | F1 0.73 | planted 0/0 offered | tok 21398/1944
+intel471_2021-08-18_information-stealer- | gold  6 pred  5 | F1 0.18 | planted 0/0 offered | tok 19663/2874
+intel471_2021-08-23_shinyhunters-data-br | gold 13 pred 14 | F1 0.92 | planted 0/0 offered | tok 19780/3408
+intel471_2021-09-09_groove-gang-ransomwa | gold 19 pred  9 | F1 0.59 | planted 0/0 offered | tok 25141/2259
+intel471_2021-09-30_public-sector-cybers | gold  5 pred  4 | F1 0.67 | planted 0/0 offered | tok 19229/1801
+intel471_2021-11-02_shipping-companies-r | gold  4 pred  4 | F1 0.25 | planted 0/0 offered | tok 18866/1828
+intel471_2021-12-09_emotet-returns-decem | gold 13 pred 15 | F1 0.59 | planted 0/0 offered | tok 24006/4370
+lab52_2020-08-26_a-twisted-malware-infec | gold 15 pred 12 | F1 0.81 | planted 0/0 offered | tok 22599/3516
+lab52_2021-04-29_chimera-apt-updates-on- | gold  6 pred  8 | F1 0.57 | planted 0/0 offered | tok 21734/2969
+lab52_2021-05-17_literature-lover-target | gold  6 pred 13 | F1 0.56 | planted 0/0 offered | tok 23006/4665
+lab52_2021-07-05_quick-review-of-babuk-r | gold  1 pred  1 | F1 1.00 | planted 0/0 offered | tok 20968/917
+lab52_2022-01-10_tokyox-dll-side-loading | gold  8 pred  5 | F1 0.62 | planted 0/0 offered | tok 21915/2228
+lab52_2022-01-12_tokyox-dll-side-loading | gold 10 pred  8 | F1 0.56 | planted 0/0 offered | tok 22031/2532
+lab52_2022-01-24_new-transparentribe-ope | gold 12 pred 10 | F1 0.57 | planted 0/0 offered | tok 22802/3294
+proofpoint_2021-10-28_ta575-uses-squid-g | gold  4 pred  3 | F1 0.57 | planted 0/0 offered | tok 20094/1672
+proofpoint_2021-11-30_high-volume-german | gold  6 pred  7 | F1 0.62 | planted 0/0 offered | tok 20664/2748
+proofpoint_2021-12-07_university-targete | gold  6 pred  7 | F1 1.00 | planted 0/0 offered | tok 21367/3618
+proofpoint_2021-12-09_holiday-feelin-ta5 | gold  6 pred  4 | F1 0.40 | planted 0/0 offered | tok 21294/1636
+proofpoint_2021-12-13_tinynuke-banking-m | gold 10 pred 11 | F1 0.40 | planted 0/0 offered | tok 23598/4021
+proofpoint_2022-01-27_oivavoii-active-ma | gold  4 pred  6 | F1 0.80 | planted 0/0 offered | tok 20373/2439
+proofpoint_2022-02-03_mfa-psa-oh-my      | gold 10 pred  4 | F1 0.43 | planted 0/0 offered | tok 21437/2665
+quoteintelligence_2021-02-16_dns-over-ht | gold  3 pred  4 | F1 0.00 | planted 0/0 offered | tok 20935/1949
+quoteintelligence_2021-04-28_us-sanction | gold  2 pred  4 | F1 0.67 | planted 0/0 offered | tok 20933/1659
+quoteintelligence_2021-05-20_how-the-dem | gold  5 pred  2 | F1 0.29 | planted 0/0 offered | tok 20976/1160
+quoteintelligence_2021-06-30_daily-opera | gold 34 pred 18 | F1 0.55 | planted 0/0 offered | tok 25238/5653
+zscaler_2021-09-09_cloudfall-targets-res | gold 11 pred 12 | F1 0.70 | planted 0/0 offered | tok 27040/4433
+zscaler_2021-09-28_squirrelwaffle-new-lo | gold 16 pred 15 | F1 0.71 | planted 0/0 offered | tok 27699/5506
+zscaler_2021-10-08_new-trickbot-and-baza | gold 15 pred 10 | F1 0.67 | planted 0/0 offered | tok 22223/3751
+zscaler_2021-10-15_atomsilo-ransomware-e | gold  9 pred  6 | F1 0.80 | planted 0/0 offered | tok 19452/1792
+zscaler_2021-10-22_new-multiloginbot-phi | gold 21 pred 12 | F1 0.61 | planted 0/0 offered | tok 22760/3953
+zscaler_2021-11-05_spike-danabot-malware | gold 16 pred  5 | F1 0.48 | planted 0/0 offered | tok 21577/1933
+zscaler_2021-11-16_return-emotet-malware | gold 15 pred  8 | F1 0.48 | planted 0/0 offered | tok 21365/3349
+
+standard / C1: mean parent F1 0.576 | planted cases offered 0 of 0 | tokens in/out 722225/94567
+parse failures: 0 | cut-off calls: 0
+W1106 12:53:47.869000 89953 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5151.69it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
