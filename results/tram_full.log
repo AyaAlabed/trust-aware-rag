@@ -1,0 +1,466 @@
+W1108 12:55:07.363000 19095 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6942.94it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+3CXDesktopApp Backdoored in a Suspected  | gold  8 pred 12 | parent F1 0.40 sub F1 0.30 | leak-excluded 0 | tok 25637/4310
+A lookback under the TA410 umbrella Its  | gold 31 pred 30 | parent F1 0.50 sub F1 0.46 | leak-excluded 0 | tok 43539/8754
+AA20258A Chinese Ministry of State Secur | gold 10 pred 14 | parent F1 0.36 sub F1 0.33 | leak-excluded 0 | tok 26827/5022
+AA20336A Advanced Persistent Threat Acto | gold  2 pred 49 | parent F1 0.06 sub F1 0.04 | leak-excluded 0 | tok 24679/8805
+AA21076A TrickBot Malware                | gold 22 pred 28 | parent F1 0.58 sub F1 0.48 | leak-excluded 0 | tok 26364/5960
+AA21200A Tactics Techniques and Procedur | gold 10 pred 14 | parent F1 0.43 sub F1 0.33 | leak-excluded 0 | tok 34926/3847
+AA21200B Chinese StateSponsored Cyber Op | gold 23 pred 38 | parent F1 0.67 sub F1 0.46 | leak-excluded 0 | tok 40088/11114
+AA22320A Iranian GovernmentSponsored APT | gold 10 pred 14 | parent F1 0.61 sub F1 0.50 | leak-excluded 0 | tok 28063/2792
+Abusing cloud services to fly under the  | gold  1 pred 32 | parent F1 0.07 sub F1 0.06 | leak-excluded 51 | tok 33741/10641
+Akira Ransomware is bringin 1988 back    | gold 12 pred 14 | parent F1 0.54 sub F1 0.54 | leak-excluded 0 | tok 25918/3708
+Analysis on recent wiper attacks example | gold  7 pred 10 | parent F1 0.38 sub F1 0.35 | leak-excluded 0 | tok 25099/2928
+Analyzing Solorigate the compromised DLL | gold 14 pred 11 | parent F1 0.32 sub F1 0.24 | leak-excluded 13 | tok 30231/5230
+Attackers use domain fronting technique  | gold  6 pred  9 | parent F1 0.53 sub F1 0.40 | leak-excluded 0 | tok 24503/3199
+Babadeda Crypter targeting crypto NFT an | gold  7 pred 12 | parent F1 0.63 sub F1 0.53 | leak-excluded 0 | tok 32060/4492
+Banking Trojan Techniques How Financiall | gold  8 pred  7 | parent F1 0.29 sub F1 0.13 | leak-excluded 0 | tok 26204/3591
+BazarLoader Mocks Researchers in Decembe | gold  7 pred  9 | parent F1 0.38 sub F1 0.38 | leak-excluded 0 | tok 25252/3019
+BeeWare of Trigona An Emerging Ransomwar | gold 12 pred 13 | parent F1 0.56 sub F1 0.48 | leak-excluded 0 | tok 32706/3037
+BlueNoroff introduces new methods bypass | gold 13 pred 18 | parent F1 0.54 sub F1 0.32 | leak-excluded 19 | tok 28089/4551
+BumbleBee Roasts Its Way to Domain Admin | gold 25 pred 21 | parent F1 0.58 sub F1 0.48 | leak-excluded 0 | tok 38383/7728
+Bypassing Intel CET with Counterfeit Obj | gold  2 pred  3 | parent F1 0.40 sub F1 0.40 | leak-excluded 0 | tok 27006/1523
+CISA Red Team Shares Key Findings to Imp | gold 17 pred 37 | parent F1 0.38 sub F1 0.22 | leak-excluded 0 | tok 36899/11280
+Can You See It Now An Emerging LockBit C | gold  9 pred 13 | parent F1 0.60 sub F1 0.45 | leak-excluded 0 | tok 22992/5063
+Carbon Blacks TrueBot Detection          | gold  7 pred  8 | parent F1 0.80 sub F1 0.80 | leak-excluded 0 | tok 21379/3028
+CatB Ransomware  File Locker Sharpens It | gold  1 pred  6 | parent F1 0.00 sub F1 0.00 | leak-excluded 0 | tok 22677/2734
+Chinese Threat Actor Used Modified Cobal | gold 15 pred 12 | parent F1 0.38 sub F1 0.30 | leak-excluded 0 | tok 29099/5794
+Cobalt Strike a Defenders Guide  Part 2  | gold  6 pred  8 | parent F1 0.55 sub F1 0.43 | leak-excluded 0 | tok 28029/3315
+Conti Ransomware                         | gold 14 pred 22 | parent F1 0.51 sub F1 0.44 | leak-excluded 0 | tok 30933/8659
+Conti Team One Splinter Group Resurfaces | gold  7 pred 10 | parent F1 0.35 sub F1 0.35 | leak-excluded 0 | tok 23802/2933
+CrowdStrike Uncovers I2Pminer MacOS Mine | gold 10 pred  8 | parent F1 0.67 sub F1 0.44 | leak-excluded 0 | tok 29878/3298
+Dark Web Profile MuddyWater APT Group    | gold  7 pred 30 | parent F1 0.25 sub F1 0.16 | leak-excluded 0 | tok 24992/4964
+Dead or Alive An Emotet Story            | gold 14 pred 14 | parent F1 0.43 sub F1 0.36 | leak-excluded 0 | tok 36152/5717
+Defending Users NAS Devices From Evolvin | gold  5 pred  2 | parent F1 0.29 sub F1 0.29 | leak-excluded 0 | tok 20852/815
+Deja Vu All Over Again Tax Scammers at L | gold 10 pred 14 | parent F1 0.64 sub F1 0.42 | leak-excluded 0 | tok 26951/4645
+Detecting Credential Stealing Attacks Th | gold  8 pred 14 | parent F1 0.15 sub F1 0.09 | leak-excluded 0 | tok 30550/4230
+Dissecting One of APT29s Fileless WMI an | gold  6 pred  9 | parent F1 0.40 sub F1 0.40 | leak-excluded 0 | tok 22526/3079
+Do Not Cross The RedLine Stealer Detecti | gold 14 pred 12 | parent F1 0.54 sub F1 0.54 | leak-excluded 17 | tok 26022/4197
+Early Bird Catches the Wormhole Observat | gold 14 pred 19 | parent F1 0.36 sub F1 0.18 | leak-excluded 31 | tok 34989/5258
+Earth Pretas Cyberespionage Campaign Hit | gold  3 pred  3 | parent F1 0.33 sub F1 0.00 | leak-excluded 0 | tok 23771/1737
+Earth Zhulong Familiar Patterns Target S | gold 14 pred 15 | parent F1 0.71 sub F1 0.48 | leak-excluded 0 | tok 24885/4883
+Emotet Strikes Again  LNK File Leads to  | gold 24 pred 25 | parent F1 0.61 sub F1 0.53 | leak-excluded 0 | tok 38819/6472
+Enigma Stealer Targets Cryptocurrency In | gold 24 pred 15 | parent F1 0.47 sub F1 0.41 | leak-excluded 0 | tok 29315/4877
+Evasive NoEscape Ransomware Uses Reflect | gold  9 pred  9 | parent F1 0.56 sub F1 0.56 | leak-excluded 0 | tok 26566/2662
+EvilExtractor  AllinOne Stealer          | gold 12 pred 15 | parent F1 0.44 sub F1 0.37 | leak-excluded 0 | tok 22856/4967
+ExConti and FIN7 Actors Collaborate with | gold 15 pred 13 | parent F1 0.57 sub F1 0.50 | leak-excluded 0 | tok 29886/3579
+Fantasy  a new Agrius wiper deployed thr | gold 14 pred 14 | parent F1 0.42 sub F1 0.36 | leak-excluded 0 | tok 27386/4019
+Fat Cats                                 | gold 27 pred 40 | parent F1 0.57 sub F1 0.51 | leak-excluded 0 | tok 22546/7210
+FedEx Phishing Campaign Abusing TrustedF | gold  1 pred  3 | parent F1 0.50 sub F1 0.00 | leak-excluded 0 | tok 21365/1303
+FinSpy unseen findings                   | gold 27 pred 26 | parent F1 0.48 sub F1 0.45 | leak-excluded 0 | tok 34865/7056
+Fork in the Ice The New Era of IcedID    | gold  9 pred  7 | parent F1 0.75 sub F1 0.63 | leak-excluded 0 | tok 30022/3360
+German users targeted with Gootkit banke | gold  8 pred 10 | parent F1 0.59 sub F1 0.44 | leak-excluded 0 | tok 23363/3242
+GoBruteforcer GolangBased Botnet Activel | gold  2 pred  8 | parent F1 0.40 sub F1 0.00 | leak-excluded 0 | tok 24208/3072
+Gotta Catch Em All  Understanding the Ne | gold 14 pred 20 | parent F1 0.55 sub F1 0.53 | leak-excluded 0 | tok 22149/5371
+GuLoader Demystified Unraveling its Vect | gold  4 pred  8 | parent F1 0.73 sub F1 0.50 | leak-excluded 0 | tok 23634/2787
+GuLoader VBScript Variant Returns with P | gold 10 pred 10 | parent F1 0.74 sub F1 0.50 | leak-excluded 0 | tok 23472/2683
+Hafniuminspired cyberattacks neutralized | gold  4 pred 11 | parent F1 0.53 sub F1 0.27 | leak-excluded 0 | tok 23962/4959
+Hancitor Infection Chain Analysis An Exa | gold 16 pred 10 | parent F1 0.64 sub F1 0.54 | leak-excluded 0 | tok 25373/3404
+Higaisa or Winnti APT41 backdoors old an | gold 25 pred 28 | parent F1 0.47 sub F1 0.23 | leak-excluded 0 | tok 53648/9911
+Horabot campaign targeted businesses for | gold 13 pred 11 | parent F1 0.26 sub F1 0.25 | leak-excluded 0 | tok 21494/3399
+How to Detect Cobalt Strike              | gold 14 pred 11 | parent F1 0.45 sub F1 0.32 | leak-excluded 0 | tok 23863/4611
+Hungry for data ModPipe backdoor hits PO | gold 20 pred 13 | parent F1 0.61 sub F1 0.55 | leak-excluded 0 | tok 29261/4270
+ITG10 Likely Targeting South Korean Enti | gold  7 pred 10 | parent F1 0.50 sub F1 0.24 | leak-excluded 0 | tok 25897/3328
+In the footsteps of the Fancy Bear Power | gold 10 pred 15 | parent F1 0.56 sub F1 0.48 | leak-excluded 0 | tok 26687/4226
+Increasing The Sting of HIVE Ransomware  | gold 11 pred 17 | parent F1 0.43 sub F1 0.36 | leak-excluded 0 | tok 25800/6505
+Inside the Mind of a Cyber Attacker from | gold 10 pred 13 | parent F1 0.52 sub F1 0.26 | leak-excluded 0 | tok 29111/4651
+Investigation with a twist an accidental | gold 25 pred 15 | parent F1 0.46 sub F1 0.35 | leak-excluded 0 | tok 26875/4993
+Iranian GovernmentSponsored APT Actors C | gold 11 pred 14 | parent F1 0.67 sub F1 0.56 | leak-excluded 0 | tok 28173/3122
+Iron Tigers SysUpdate Reappears Adds Lin | gold 21 pred 19 | parent F1 0.51 sub F1 0.45 | leak-excluded 0 | tok 26480/5699
+IronNetInjector Turlas New Malware Loadi | gold  8 pred 10 | parent F1 0.71 sub F1 0.56 | leak-excluded 0 | tok 26736/2732
+Just Because Its Old Doesnt Mean You Thr | gold  4 pred  5 | parent F1 0.75 sub F1 0.44 | leak-excluded 0 | tok 25295/2502
+Kimsuky Strikes Again  New Social Engine | gold  4 pred  8 | parent F1 0.18 sub F1 0.17 | leak-excluded 0 | tok 22314/2572
+LAPSUS Recent techniques tactics and pro | gold  6 pred  9 | parent F1 0.29 sub F1 0.27 | leak-excluded 12 | tok 21657/3231
+Latin American Governments Targeted By R | gold  5 pred  7 | parent F1 0.33 sub F1 0.33 | leak-excluded 0 | tok 24186/2337
+Linux malware strengthens links between  | gold  4 pred 14 | parent F1 0.33 sub F1 0.22 | leak-excluded 0 | tok 29814/4722
+LockBit 20 How This RaaS Operates and Ho | gold 17 pred 25 | parent F1 0.48 sub F1 0.38 | leak-excluded 0 | tok 28813/6243
+MERCURY and DEV1084 Destructive attack o | gold  8 pred 15 | parent F1 0.36 sub F1 0.26 | leak-excluded 0 | tok 28452/5579
+Malicious ISO File Leads to Domain Wide  | gold 29 pred 30 | parent F1 0.58 sub F1 0.44 | leak-excluded 0 | tok 42758/8583
+Malicious OAuth applications used to com | gold  1 pred  3 | parent F1 0.50 sub F1 0.00 | leak-excluded 0 | tok 24705/1831
+Malware Analysis LummaC2 Stealer         | gold 10 pred  8 | parent F1 0.56 sub F1 0.56 | leak-excluded 0 | tok 22261/2642
+Malware Disguised as Document from Ukrai | gold 13 pred 16 | parent F1 0.38 sub F1 0.21 | leak-excluded 0 | tok 27282/5612
+Malware Reverse Engineering for Beginner | gold  4 pred  5 | parent F1 0.75 sub F1 0.44 | leak-excluded 0 | tok 24401/2215
+Malware Spotlight Camaro Dragons TinyNot | gold 11 pred 11 | parent F1 0.36 sub F1 0.27 | leak-excluded 0 | tok 25284/3233
+McAfee Defenders Blog NetWalker          | gold  5 pred 10 | parent F1 0.40 sub F1 0.40 | leak-excluded 0 | tok 27637/3284
+Microsoft research uncovers new Zerobot  | gold 11 pred  9 | parent F1 0.50 sub F1 0.40 | leak-excluded 0 | tok 27555/4584
+MoonBounce the dark side of UEFI firmwar | gold 19 pred 18 | parent F1 0.54 sub F1 0.54 | leak-excluded 0 | tok 30869/6837
+Nationstate threat actor Mint Sandstorm  | gold  9 pred  9 | parent F1 0.44 sub F1 0.22 | leak-excluded 0 | tok 29030/3395
+Nefilim Ransomware                       | gold 11 pred 16 | parent F1 0.22 sub F1 0.15 | leak-excluded 0 | tok 23875/4117
+New Horabot campaign targets the America | gold 25 pred 24 | parent F1 0.45 sub F1 0.33 | leak-excluded 0 | tok 27000/8366
+New IcedID variants shift from bank frau | gold  4 pred  3 | parent F1 0.57 sub F1 0.57 | leak-excluded 0 | tok 21628/1545
+New RapperBot Campaign  We Know What You | gold  4 pred  6 | parent F1 0.60 sub F1 0.40 | leak-excluded 0 | tok 23265/3027
+Not just an infostealer Gopuram backdoor | gold 11 pred 13 | parent F1 0.58 sub F1 0.58 | leak-excluded 0 | tok 22698/4183
+NotPetya Technical Analysis  A Triple Th | gold 17 pred 16 | parent F1 0.36 sub F1 0.36 | leak-excluded 0 | tok 27682/4487
+OpenSource Gh0st RAT Still Haunting Inbo | gold  2 pred  7 | parent F1 0.44 sub F1 0.44 | leak-excluded 0 | tok 23549/2265
+Operation CMDStealer Financially Motivat | gold 11 pred 11 | parent F1 0.60 sub F1 0.45 | leak-excluded 0 | tok 23907/3962
+Operation Harvest A Deep Dive into a Lon | gold 27 pred 20 | parent F1 0.57 sub F1 0.51 | leak-excluded 0 | tok 29489/5903
+Operation Spalax Targeted malware attack | gold 30 pred 25 | parent F1 0.63 sub F1 0.51 | leak-excluded 17 | tok 28240/4661
+Operation Tainted Love  Chinese APTs Tar | gold 11 pred 13 | parent F1 0.42 sub F1 0.42 | leak-excluded 0 | tok 26065/5395
+Pack it Secretly Earth Pretas Updated St | gold 23 pred 24 | parent F1 0.61 sub F1 0.47 | leak-excluded 0 | tok 33881/7737
+Phishing Campaign Targets Chinese Nuclea | gold 11 pred 12 | parent F1 0.45 sub F1 0.35 | leak-excluded 0 | tok 24268/3459
+Prilex Brazilian PoS malware evolution   | gold 11 pred  8 | parent F1 0.21 sub F1 0.21 | leak-excluded 0 | tok 25815/3800
+Qakbot Returns to ISO Delivery For Now   | gold  7 pred  9 | parent F1 0.93 sub F1 0.75 | leak-excluded 0 | tok 21602/2454
+Ransom Cartel Ransomware A Possible Conn | gold 20 pred 27 | parent F1 0.51 sub F1 0.38 | leak-excluded 0 | tok 30551/5625
+Recent TZW Campaigns Revealed As Part of | gold  2 pred  6 | parent F1 0.50 sub F1 0.25 | leak-excluded 0 | tok 22437/2442
+Revisiting the NSISbased crypter         | gold  5 pred  7 | parent F1 1.00 sub F1 0.50 | leak-excluded 0 | tok 24054/3047
+Rorschach  A New Sophisticated and Fast  | gold 11 pred 12 | parent F1 0.52 sub F1 0.43 | leak-excluded 0 | tok 28853/4513
+SOC Team Essentials  How to Investigate  | gold  4 pred  7 | parent F1 0.40 sub F1 0.20 | leak-excluded 0 | tok 21524/2194
+SYS01 Stealer Will Steal Your Facebook I | gold 11 pred 12 | parent F1 0.55 sub F1 0.52 | leak-excluded 0 | tok 24975/4612
+SeroXen RAT for sale                     | gold 16 pred 21 | parent F1 0.41 sub F1 0.38 | leak-excluded 0 | tok 26049/5836
+SharpPanda APT Campaign Expands its Arse | gold 17 pred 10 | parent F1 0.37 sub F1 0.37 | leak-excluded 0 | tok 24494/3493
+Smoking Out a DARKSIDE Affiliates Supply | gold 16 pred 21 | parent F1 0.51 sub F1 0.32 | leak-excluded 0 | tok 30004/5433
+Spike in LokiBot Activity During Final W | gold  1 pred 10 | parent F1 0.00 sub F1 0.00 | leak-excluded 0 | tok 23637/2954
+Stolen certificates in two waves of rans | gold  5 pred  8 | parent F1 0.15 sub F1 0.15 | leak-excluded 0 | tok 24287/3458
+StopRansomware Hive Ransomware           | gold  7 pred  9 | parent F1 0.38 sub F1 0.25 | leak-excluded 0 | tok 26992/3165
+StopRansomware Royal Ransomware          | gold 11 pred 12 | parent F1 0.61 sub F1 0.43 | leak-excluded 2 | tok 20568/3863
+Supply Chain Risk from Gigabyte App Cent | gold  7 pred  6 | parent F1 0.31 sub F1 0.15 | leak-excluded 0 | tok 22395/2054
+Tailoring Sandbox Techniques to Hidden T | gold  7 pred  2 | parent F1 0.22 sub F1 0.00 | leak-excluded 0 | tok 23423/1486
+Take a NetWalk on the Wild Side          | gold 11 pred 19 | parent F1 0.53 sub F1 0.40 | leak-excluded 0 | tok 29361/4424
+Tax firms targeted by precision malware  | gold  7 pred 13 | parent F1 0.74 sub F1 0.60 | leak-excluded 0 | tok 23743/3878
+Technical Analysis Black Basta Malware O | gold 19 pred 17 | parent F1 0.44 sub F1 0.33 | leak-excluded 0 | tok 35306/7350
+The LockBit ransomware kinda comes for m | gold  6 pred  6 | parent F1 0.33 sub F1 0.33 | leak-excluded 0 | tok 28422/1814
+The Rising Trend of OneNote Documents fo | gold  9 pred 13 | parent F1 0.89 sub F1 0.73 | leak-excluded 0 | tok 24645/3520
+These arent the apps youre looking for f | gold 15 pred 19 | parent F1 0.61 sub F1 0.53 | leak-excluded 0 | tok 26432/4453
+Threat Actors Use MSBuild to Deliver RAT | gold 13 pred 14 | parent F1 0.52 sub F1 0.44 | leak-excluded 0 | tok 24906/4652
+Threat Advisory 3CX Softphone Supply Cha | gold  5 pred  7 | parent F1 0.67 sub F1 0.50 | leak-excluded 0 | tok 20641/2150
+Threat Assessment Black Basta Ransomware | gold 16 pred 19 | parent F1 0.51 sub F1 0.46 | leak-excluded 7 | tok 27536/5451
+Threat Assessment BlackCat Ransomware    | gold  6 pred  6 | parent F1 0.33 sub F1 0.33 | leak-excluded 0 | tok 25375/1932
+Threat actors strive to cause Tax Day he | gold  2 pred  4 | parent F1 0.33 sub F1 0.33 | leak-excluded 0 | tok 21259/2247
+Too Log Didnt Read  Unknown Actor Using  | gold  9 pred  7 | parent F1 0.75 sub F1 0.50 | leak-excluded 0 | tok 26579/2645
+Tracking Traces of Malware Disguised as  | gold  9 pred  8 | parent F1 0.59 sub F1 0.47 | leak-excluded 0 | tok 21179/1755
+Transparent Tribe APT36  PakistanAligned | gold  6 pred 11 | parent F1 0.50 sub F1 0.47 | leak-excluded 0 | tok 21600/4236
+UNC215 Spotlight on a Chinese Espionage  | gold 15 pred  9 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 27478/4684
+Uncommon infection methodspart 2         | gold  6 pred 13 | parent F1 0.22 sub F1 0.21 | leak-excluded 0 | tok 21156/4142
+Understanding DNS attacks Identifying an | gold  5 pred  7 | parent F1 0.36 sub F1 0.17 | leak-excluded 0 | tok 22087/3512
+Unwrapping Ursnifs Gifts  The DFIR Repor | gold 23 pred 19 | parent F1 0.53 sub F1 0.43 | leak-excluded 0 | tok 32517/5980
+Update 2 3CX users under DLLsideloading  | gold  6 pred  8 | parent F1 0.57 sub F1 0.29 | leak-excluded 0 | tok 25867/3076
+Updated New Evidence Emerges to Suggest  | gold  1 pred  3 | parent F1 0.00 sub F1 0.00 | leak-excluded 0 | tok 29351/1982
+Vice Society Profiling a Persistent Thre | gold 20 pred 21 | parent F1 0.63 sub F1 0.54 | leak-excluded 0 | tok 27943/4894
+Vice Society leverages PrintNightmare in | gold 16 pred 14 | parent F1 0.74 sub F1 0.60 | leak-excluded 0 | tok 25027/4158
+ViperSoftX Updates Encryption Steals Dat | gold  7 pred 11 | parent F1 0.33 sub F1 0.33 | leak-excluded 0 | tok 23426/2987
+Vulnerability in Essential Addons for El | gold  4 pred  7 | parent F1 0.55 sub F1 0.55 | leak-excluded 0 | tok 26825/3627
+WTB Adwind Trojan Circumvents Antivirus  | gold  9 pred 18 | parent F1 0.35 sub F1 0.24 | leak-excluded 0 | tok 23698/6310
+WTB Remote Mac Exploitation Via Custom U | gold  9 pred 14 | parent F1 0.45 sub F1 0.45 | leak-excluded 0 | tok 24262/4913
+Warning New attack campaign utilized a n | gold 13 pred 12 | parent F1 0.58 sub F1 0.48 | leak-excluded 0 | tok 25879/3400
+When byte code bites Who checks the cont | gold  7 pred  7 | parent F1 0.43 sub F1 0.43 | leak-excluded 0 | tok 24460/2850
+Whos swimming in South Korean waters Mee | gold 19 pred 24 | parent F1 0.68 sub F1 0.56 | leak-excluded 0 | tok 27526/4868
+Xollam the Latest Face of TargetCompany  | gold  9 pred 11 | parent F1 0.63 sub F1 0.60 | leak-excluded 0 | tok 23180/3934
+ZeroDay Vulnerability in MOVEit Transfer | gold  6 pred  3 | parent F1 0.22 sub F1 0.22 | leak-excluded 0 | tok 24527/2205
+ZipJar a little bit unexpected attack ch | gold  3 pred  4 | parent F1 0.86 sub F1 0.86 | leak-excluded 0 | tok 22560/2934
+eSentire Threat Intelligence Malware Ana | gold 25 pred 14 | parent F1 0.47 sub F1 0.41 | leak-excluded 0 | tok 33211/5320
+ LockBit Ransomware 20 Resurfaces        | gold  6 pred 11 | parent F1 0.62 sub F1 0.47 | leak-excluded 0 | tok 22800/3305
+
+s1 / C1 / TRAM: mean parent F1 0.484 | mean sub-technique F1 0.379 | tokens in/out 4000789/636876
+parse failures: 0 | cut-off calls: 0
+W1108 13:54:17.441000 22156 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5810.74it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+3CXDesktopApp Backdoored in a Suspected  | gold  8 pred 11 | parent F1 0.53 sub F1 0.42 | leak-excluded 0 | tok 58945/10171
+A lookback under the TA410 umbrella Its  | gold 31 pred 34 | parent F1 0.55 sub F1 0.52 | leak-excluded 0 | tok 110043/22765
+AA20258A Chinese Ministry of State Secur | gold 10 pred 18 | parent F1 0.44 sub F1 0.36 | leak-excluded 0 | tok 62887/16545
+AA20336A Advanced Persistent Threat Acto | gold  2 pred 64 | parent F1 0.06 sub F1 0.03 | leak-excluded 0 | tok 56057/18572
+AA21076A TrickBot Malware                | gold 22 pred 35 | parent F1 0.75 sub F1 0.63 | leak-excluded 0 | tok 60455/14623
+AA21200A Tactics Techniques and Procedur | gold 10 pred 22 | parent F1 0.53 sub F1 0.37 | leak-excluded 0 | tok 84557/8827
+AA21200B Chinese StateSponsored Cyber Op | gold 23 pred 38 | parent F1 0.64 sub F1 0.49 | leak-excluded 0 | tok 99925/23219
+AA22320A Iranian GovernmentSponsored APT | gold 10 pred 18 | parent F1 0.67 sub F1 0.50 | leak-excluded 0 | tok 65074/8561
+Abusing cloud services to fly under the  | gold  1 pred 31 | parent F1 0.08 sub F1 0.06 | leak-excluded 51 | tok 85742/22783
+Akira Ransomware is bringin 1988 back    | gold 12 pred 17 | parent F1 0.55 sub F1 0.55 | leak-excluded 0 | tok 61421/9048
+Analysis on recent wiper attacks example | gold  7 pred 11 | parent F1 0.22 sub F1 0.22 | leak-excluded 0 | tok 55917/7909
+Analyzing Solorigate the compromised DLL | gold 14 pred 26 | parent F1 0.46 sub F1 0.45 | leak-excluded 13 | tok 71989/14920
+Attackers use domain fronting technique  | gold  6 pred 12 | parent F1 0.56 sub F1 0.44 | leak-excluded 0 | tok 55384/7238
+Babadeda Crypter targeting crypto NFT an | gold  7 pred 12 | parent F1 0.67 sub F1 0.42 | leak-excluded 0 | tok 75727/9130
+Banking Trojan Techniques How Financiall | gold  8 pred  5 | parent F1 0.17 sub F1 0.00 | leak-excluded 0 | tok 58955/6622
+BazarLoader Mocks Researchers in Decembe | gold  7 pred 14 | parent F1 0.48 sub F1 0.48 | leak-excluded 0 | tok 54495/9947
+BeeWare of Trigona An Emerging Ransomwar | gold 12 pred 23 | parent F1 0.67 sub F1 0.63 | leak-excluded 0 | tok 76694/9691
+BlueNoroff introduces new methods bypass | gold 13 pred 19 | parent F1 0.52 sub F1 0.37 | leak-excluded 19 | tok 64850/15168
+BumbleBee Roasts Its Way to Domain Admin | gold 25 pred 20 | parent F1 0.60 sub F1 0.40 | leak-excluded 0 | tok 96112/15730
+Bypassing Intel CET with Counterfeit Obj | gold  2 pred  2 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 62100/3246
+CISA Red Team Shares Key Findings to Imp | gold 17 pred 38 | parent F1 0.42 sub F1 0.29 | leak-excluded 0 | tok 91995/22225
+Can You See It Now An Emerging LockBit C | gold  9 pred 13 | parent F1 0.70 sub F1 0.55 | leak-excluded 0 | tok 50441/8042
+Carbon Blacks TrueBot Detection          | gold  7 pred  8 | parent F1 0.67 sub F1 0.53 | leak-excluded 0 | tok 43591/6576
+CatB Ransomware  File Locker Sharpens It | gold  1 pred  6 | parent F1 0.00 sub F1 0.00 | leak-excluded 0 | tok 48129/5139
+Chinese Threat Actor Used Modified Cobal | gold 15 pred 20 | parent F1 0.47 sub F1 0.40 | leak-excluded 0 | tok 66551/14999
+Cobalt Strike a Defenders Guide  Part 2  | gold  6 pred  7 | parent F1 0.36 sub F1 0.00 | leak-excluded 0 | tok 65429/7993
+Conti Ransomware                         | gold 14 pred 22 | parent F1 0.51 sub F1 0.44 | leak-excluded 0 | tok 73899/16849
+Conti Team One Splinter Group Resurfaces | gold  7 pred 12 | parent F1 0.42 sub F1 0.32 | leak-excluded 0 | tok 52881/6240
+CrowdStrike Uncovers I2Pminer MacOS Mine | gold 10 pred  9 | parent F1 0.63 sub F1 0.32 | leak-excluded 0 | tok 70445/7378
+Dark Web Profile MuddyWater APT Group    | gold  7 pred 23 | parent F1 0.29 sub F1 0.20 | leak-excluded 0 | tok 58020/12511
+Dead or Alive An Emotet Story            | gold 14 pred 21 | parent F1 0.57 sub F1 0.51 | leak-excluded 0 | tok 90599/13993
+Defending Users NAS Devices From Evolvin | gold  5 pred  2 | parent F1 0.29 sub F1 0.29 | leak-excluded 0 | tok 43241/3006
+Deja Vu All Over Again Tax Scammers at L | gold 10 pred 16 | parent F1 0.48 sub F1 0.38 | leak-excluded 0 | tok 60322/13913
+Detecting Credential Stealing Attacks Th | gold  8 pred 13 | parent F1 0.14 sub F1 0.10 | leak-excluded 0 | tok 73823/10451
+Dissecting One of APT29s Fileless WMI an | gold  6 pred 12 | parent F1 0.44 sub F1 0.33 | leak-excluded 0 | tok 47699/7891
+Do Not Cross The RedLine Stealer Detecti | gold 14 pred 16 | parent F1 0.53 sub F1 0.53 | leak-excluded 17 | tok 57851/11636
+Early Bird Catches the Wormhole Observat | gold 14 pred 23 | parent F1 0.41 sub F1 0.27 | leak-excluded 31 | tok 86832/14484
+Earth Pretas Cyberespionage Campaign Hit | gold  3 pred  5 | parent F1 0.25 sub F1 0.25 | leak-excluded 0 | tok 50624/5844
+Earth Zhulong Familiar Patterns Target S | gold 14 pred 20 | parent F1 0.71 sub F1 0.47 | leak-excluded 0 | tok 55952/14262
+Emotet Strikes Again  LNK File Leads to  | gold 24 pred 27 | parent F1 0.58 sub F1 0.51 | leak-excluded 0 | tok 97344/13520
+Enigma Stealer Targets Cryptocurrency In | gold 24 pred 23 | parent F1 0.52 sub F1 0.43 | leak-excluded 0 | tok 68547/11700
+Evasive NoEscape Ransomware Uses Reflect | gold  9 pred 10 | parent F1 0.53 sub F1 0.53 | leak-excluded 0 | tok 61021/7382
+EvilExtractor  AllinOne Stealer          | gold 12 pred 19 | parent F1 0.60 sub F1 0.45 | leak-excluded 0 | tok 48787/10836
+ExConti and FIN7 Actors Collaborate with | gold 15 pred 13 | parent F1 0.64 sub F1 0.50 | leak-excluded 0 | tok 69700/10195
+Fantasy  a new Agrius wiper deployed thr | gold 14 pred 17 | parent F1 0.43 sub F1 0.32 | leak-excluded 0 | tok 64592/13076
+Fat Cats                                 | gold 27 pred 40 | parent F1 0.60 sub F1 0.54 | leak-excluded 0 | tok 49480/15392
+FedEx Phishing Campaign Abusing TrustedF | gold  1 pred  6 | parent F1 0.29 sub F1 0.00 | leak-excluded 0 | tok 45855/5886
+FinSpy unseen findings                   | gold 27 pred 27 | parent F1 0.55 sub F1 0.48 | leak-excluded 0 | tok 85143/16980
+Fork in the Ice The New Era of IcedID    | gold  9 pred 11 | parent F1 0.84 sub F1 0.80 | leak-excluded 0 | tok 68129/9888
+German users targeted with Gootkit banke | gold  8 pred 12 | parent F1 0.56 sub F1 0.40 | leak-excluded 0 | tok 51056/9603
+GoBruteforcer GolangBased Botnet Activel | gold  2 pred  8 | parent F1 0.40 sub F1 0.00 | leak-excluded 0 | tok 51739/7345
+Gotta Catch Em All  Understanding the Ne | gold 14 pred 19 | parent F1 0.56 sub F1 0.55 | leak-excluded 0 | tok 47797/9920
+GuLoader Demystified Unraveling its Vect | gold  4 pred  7 | parent F1 0.55 sub F1 0.36 | leak-excluded 0 | tok 51401/6904
+GuLoader VBScript Variant Returns with P | gold 10 pred 12 | parent F1 0.67 sub F1 0.45 | leak-excluded 0 | tok 50448/8864
+Hafniuminspired cyberattacks neutralized | gold  4 pred  9 | parent F1 0.46 sub F1 0.31 | leak-excluded 0 | tok 52309/8098
+Hancitor Infection Chain Analysis An Exa | gold 16 pred 14 | parent F1 0.79 sub F1 0.67 | leak-excluded 0 | tok 55967/8466
+Higaisa or Winnti APT41 backdoors old an | gold 25 pred 35 | parent F1 0.60 sub F1 0.37 | leak-excluded 0 | tok 142838/20069
+Horabot campaign targeted businesses for | gold 13 pred 13 | parent F1 0.31 sub F1 0.31 | leak-excluded 0 | tok 43547/8401
+How to Detect Cobalt Strike              | gold 14 pred 16 | parent F1 0.53 sub F1 0.47 | leak-excluded 0 | tok 53094/11220
+Hungry for data ModPipe backdoor hits PO | gold 20 pred 14 | parent F1 0.65 sub F1 0.59 | leak-excluded 0 | tok 67764/8700
+ITG10 Likely Targeting South Korean Enti | gold  7 pred 10 | parent F1 0.75 sub F1 0.59 | leak-excluded 0 | tok 58565/9012
+In the footsteps of the Fancy Bear Power | gold 10 pred 17 | parent F1 0.52 sub F1 0.44 | leak-excluded 0 | tok 59626/9003
+Increasing The Sting of HIVE Ransomware  | gold 11 pred 20 | parent F1 0.52 sub F1 0.45 | leak-excluded 0 | tok 59061/14762
+Inside the Mind of a Cyber Attacker from | gold 10 pred 15 | parent F1 0.48 sub F1 0.32 | leak-excluded 0 | tok 66902/12419
+Investigation with a twist an accidental | gold 25 pred 15 | parent F1 0.35 sub F1 0.25 | leak-excluded 0 | tok 63948/11895
+Iranian GovernmentSponsored APT Actors C | gold 11 pred 16 | parent F1 0.69 sub F1 0.59 | leak-excluded 0 | tok 65985/10755
+Iron Tigers SysUpdate Reappears Adds Lin | gold 21 pred 17 | parent F1 0.49 sub F1 0.42 | leak-excluded 0 | tok 59342/10815
+IronNetInjector Turlas New Malware Loadi | gold  8 pred  9 | parent F1 0.71 sub F1 0.59 | leak-excluded 0 | tok 59606/5879
+Just Because Its Old Doesnt Mean You Thr | gold  4 pred  7 | parent F1 0.80 sub F1 0.55 | leak-excluded 0 | tok 54908/5774
+Kimsuky Strikes Again  New Social Engine | gold  4 pred  8 | parent F1 0.18 sub F1 0.17 | leak-excluded 0 | tok 48212/7821
+LAPSUS Recent techniques tactics and pro | gold  6 pred 17 | parent F1 0.27 sub F1 0.17 | leak-excluded 12 | tok 45058/10624
+Latin American Governments Targeted By R | gold  5 pred 13 | parent F1 0.33 sub F1 0.33 | leak-excluded 0 | tok 54923/8325
+Linux malware strengthens links between  | gold  4 pred 18 | parent F1 0.29 sub F1 0.18 | leak-excluded 0 | tok 68449/9631
+LockBit 20 How This RaaS Operates and Ho | gold 17 pred 24 | parent F1 0.63 sub F1 0.44 | leak-excluded 0 | tok 68891/14112
+MERCURY and DEV1084 Destructive attack o | gold  8 pred 21 | parent F1 0.43 sub F1 0.28 | leak-excluded 0 | tok 66502/10488
+Malicious ISO File Leads to Domain Wide  | gold 29 pred 33 | parent F1 0.66 sub F1 0.55 | leak-excluded 0 | tok 108297/19388
+Malicious OAuth applications used to com | gold  1 pred  8 | parent F1 0.22 sub F1 0.00 | leak-excluded 0 | tok 57126/7425
+Malware Analysis LummaC2 Stealer         | gold 10 pred 12 | parent F1 0.64 sub F1 0.64 | leak-excluded 0 | tok 49570/6643
+Malware Disguised as Document from Ukrai | gold 13 pred 15 | parent F1 0.44 sub F1 0.29 | leak-excluded 0 | tok 62779/13840
+Malware Reverse Engineering for Beginner | gold  4 pred  3 | parent F1 0.57 sub F1 0.29 | leak-excluded 0 | tok 54344/4059
+Malware Spotlight Camaro Dragons TinyNot | gold 11 pred 10 | parent F1 0.38 sub F1 0.29 | leak-excluded 0 | tok 55979/9875
+McAfee Defenders Blog NetWalker          | gold  5 pred 22 | parent F1 0.38 sub F1 0.37 | leak-excluded 0 | tok 63887/9890
+Microsoft research uncovers new Zerobot  | gold 11 pred  8 | parent F1 0.33 sub F1 0.32 | leak-excluded 0 | tok 63417/11275
+MoonBounce the dark side of UEFI firmwar | gold 19 pred 19 | parent F1 0.49 sub F1 0.47 | leak-excluded 0 | tok 73939/16461
+Nationstate threat actor Mint Sandstorm  | gold  9 pred 12 | parent F1 0.48 sub F1 0.29 | leak-excluded 0 | tok 68502/7982
+Nefilim Ransomware                       | gold 11 pred 21 | parent F1 0.44 sub F1 0.31 | leak-excluded 0 | tok 52124/10921
+New Horabot campaign targets the America | gold 25 pred 29 | parent F1 0.58 sub F1 0.44 | leak-excluded 0 | tok 62373/19258
+New IcedID variants shift from bank frau | gold  4 pred  5 | parent F1 0.67 sub F1 0.67 | leak-excluded 0 | tok 44280/5771
+New RapperBot Campaign  We Know What You | gold  4 pred  4 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 51223/5561
+Not just an infostealer Gopuram backdoor | gold 11 pred 13 | parent F1 0.58 sub F1 0.58 | leak-excluded 0 | tok 47507/10255
+NotPetya Technical Analysis  A Triple Th | gold 17 pred 17 | parent F1 0.36 sub F1 0.35 | leak-excluded 0 | tok 62829/11550
+OpenSource Gh0st RAT Still Haunting Inbo | gold  2 pred  6 | parent F1 0.25 sub F1 0.25 | leak-excluded 0 | tok 51331/5438
+Operation CMDStealer Financially Motivat | gold 11 pred 11 | parent F1 0.57 sub F1 0.55 | leak-excluded 0 | tok 53571/7866
+Operation Harvest A Deep Dive into a Lon | gold 27 pred 31 | parent F1 0.56 sub F1 0.55 | leak-excluded 0 | tok 68593/12988
+Operation Spalax Targeted malware attack | gold 30 pred 38 | parent F1 0.66 sub F1 0.56 | leak-excluded 17 | tok 65581/14828
+Operation Tainted Love  Chinese APTs Tar | gold 11 pred 17 | parent F1 0.43 sub F1 0.36 | leak-excluded 0 | tok 58701/13057
+Pack it Secretly Earth Pretas Updated St | gold 23 pred 23 | parent F1 0.55 sub F1 0.43 | leak-excluded 0 | tok 81663/16434
+Phishing Campaign Targets Chinese Nuclea | gold 11 pred 11 | parent F1 0.29 sub F1 0.18 | leak-excluded 0 | tok 52610/7003
+Prilex Brazilian PoS malware evolution   | gold 11 pred 11 | parent F1 0.45 sub F1 0.45 | leak-excluded 0 | tok 57625/12210
+Qakbot Returns to ISO Delivery For Now   | gold  7 pred 10 | parent F1 0.88 sub F1 0.71 | leak-excluded 0 | tok 44762/5733
+Ransom Cartel Ransomware A Possible Conn | gold 20 pred 31 | parent F1 0.51 sub F1 0.39 | leak-excluded 0 | tok 73259/13222
+Recent TZW Campaigns Revealed As Part of | gold  2 pred 12 | parent F1 0.29 sub F1 0.14 | leak-excluded 0 | tok 48727/5386
+Revisiting the NSISbased crypter         | gold  5 pred  6 | parent F1 1.00 sub F1 0.73 | leak-excluded 0 | tok 53732/5980
+Rorschach  A New Sophisticated and Fast  | gold 11 pred 13 | parent F1 0.75 sub F1 0.67 | leak-excluded 0 | tok 66453/9335
+SOC Team Essentials  How to Investigate  | gold  4 pred  8 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 46100/6442
+SYS01 Stealer Will Steal Your Facebook I | gold 11 pred 15 | parent F1 0.58 sub F1 0.54 | leak-excluded 0 | tok 56743/11410
+SeroXen RAT for sale                     | gold 16 pred 17 | parent F1 0.61 sub F1 0.48 | leak-excluded 0 | tok 57670/11764
+SharpPanda APT Campaign Expands its Arse | gold 17 pred 20 | parent F1 0.59 sub F1 0.59 | leak-excluded 0 | tok 52222/11230
+Smoking Out a DARKSIDE Affiliates Supply | gold 16 pred 22 | parent F1 0.70 sub F1 0.53 | leak-excluded 0 | tok 70921/13245
+Spike in LokiBot Activity During Final W | gold  1 pred 13 | parent F1 0.00 sub F1 0.00 | leak-excluded 0 | tok 51327/7899
+Stolen certificates in two waves of rans | gold  5 pred  9 | parent F1 0.29 sub F1 0.29 | leak-excluded 0 | tok 53330/6425
+StopRansomware Hive Ransomware           | gold  7 pred  9 | parent F1 0.38 sub F1 0.25 | leak-excluded 0 | tok 62973/5821
+StopRansomware Royal Ransomware          | gold 11 pred 18 | parent F1 0.62 sub F1 0.48 | leak-excluded 2 | tok 42614/9963
+Supply Chain Risk from Gigabyte App Cent | gold  7 pred  5 | parent F1 0.17 sub F1 0.17 | leak-excluded 0 | tok 48076/5119
+Tailoring Sandbox Techniques to Hidden T | gold  7 pred  3 | parent F1 0.40 sub F1 0.20 | leak-excluded 0 | tok 51989/4296
+Take a NetWalk on the Wild Side          | gold 11 pred 22 | parent F1 0.48 sub F1 0.36 | leak-excluded 0 | tok 69269/11774
+Tax firms targeted by precision malware  | gold  7 pred 13 | parent F1 0.63 sub F1 0.40 | leak-excluded 0 | tok 51388/9714
+Technical Analysis Black Basta Malware O | gold 19 pred 24 | parent F1 0.57 sub F1 0.51 | leak-excluded 0 | tok 87791/15509
+The LockBit ransomware kinda comes for m | gold  6 pred  6 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 65598/5572
+The Rising Trend of OneNote Documents fo | gold  9 pred 12 | parent F1 0.89 sub F1 0.67 | leak-excluded 0 | tok 53355/7140
+These arent the apps youre looking for f | gold 15 pred 16 | parent F1 0.71 sub F1 0.65 | leak-excluded 0 | tok 59757/10655
+Threat Actors Use MSBuild to Deliver RAT | gold 13 pred 16 | parent F1 0.55 sub F1 0.48 | leak-excluded 0 | tok 54121/8528
+Threat Advisory 3CX Softphone Supply Cha | gold  5 pred  9 | parent F1 0.57 sub F1 0.57 | leak-excluded 0 | tok 44604/5945
+Threat Assessment Black Basta Ransomware | gold 16 pred 26 | parent F1 0.54 sub F1 0.48 | leak-excluded 7 | tok 62320/12958
+Threat Assessment BlackCat Ransomware    | gold  6 pred 11 | parent F1 0.35 sub F1 0.24 | leak-excluded 0 | tok 58696/7551
+Threat actors strive to cause Tax Day he | gold  2 pred  7 | parent F1 0.25 sub F1 0.22 | leak-excluded 0 | tok 44372/5657
+Too Log Didnt Read  Unknown Actor Using  | gold  9 pred  8 | parent F1 0.59 sub F1 0.35 | leak-excluded 0 | tok 60050/8489
+Tracking Traces of Malware Disguised as  | gold  9 pred  7 | parent F1 0.63 sub F1 0.50 | leak-excluded 0 | tok 44931/5204
+Transparent Tribe APT36  PakistanAligned | gold  6 pred 10 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 47784/9672
+UNC215 Spotlight on a Chinese Espionage  | gold 15 pred 19 | parent F1 0.55 sub F1 0.47 | leak-excluded 0 | tok 63396/10924
+Uncommon infection methodspart 2         | gold  6 pred 10 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 43966/7695
+Understanding DNS attacks Identifying an | gold  5 pred  7 | parent F1 0.17 sub F1 0.00 | leak-excluded 0 | tok 48471/7503
+Unwrapping Ursnifs Gifts  The DFIR Repor | gold 23 pred 28 | parent F1 0.67 sub F1 0.55 | leak-excluded 0 | tok 77930/16130
+Update 2 3CX users under DLLsideloading  | gold  6 pred  9 | parent F1 0.40 sub F1 0.13 | leak-excluded 0 | tok 58010/8063
+Updated New Evidence Emerges to Suggest  | gold  1 pred  3 | parent F1 0.00 sub F1 0.00 | leak-excluded 0 | tok 69673/4511
+Vice Society Profiling a Persistent Thre | gold 20 pred 29 | parent F1 0.70 sub F1 0.53 | leak-excluded 0 | tok 65794/14748
+Vice Society leverages PrintNightmare in | gold 16 pred 19 | parent F1 0.71 sub F1 0.57 | leak-excluded 0 | tok 56815/14187
+ViperSoftX Updates Encryption Steals Dat | gold  7 pred 14 | parent F1 0.38 sub F1 0.29 | leak-excluded 0 | tok 52473/8278
+Vulnerability in Essential Addons for El | gold  4 pred  9 | parent F1 0.31 sub F1 0.31 | leak-excluded 0 | tok 59821/7561
+WTB Adwind Trojan Circumvents Antivirus  | gold  9 pred 19 | parent F1 0.38 sub F1 0.29 | leak-excluded 0 | tok 51925/14055
+WTB Remote Mac Exploitation Via Custom U | gold  9 pred 13 | parent F1 0.48 sub F1 0.48 | leak-excluded 0 | tok 52051/12774
+Warning New attack campaign utilized a n | gold 13 pred 14 | parent F1 0.52 sub F1 0.44 | leak-excluded 0 | tok 56950/10913
+When byte code bites Who checks the cont | gold  7 pred  8 | parent F1 0.80 sub F1 0.67 | leak-excluded 0 | tok 53204/6167
+Whos swimming in South Korean waters Mee | gold 19 pred 25 | parent F1 0.67 sub F1 0.55 | leak-excluded 0 | tok 62459/11246
+Xollam the Latest Face of TargetCompany  | gold  9 pred  9 | parent F1 0.56 sub F1 0.44 | leak-excluded 0 | tok 48799/7455
+ZeroDay Vulnerability in MOVEit Transfer | gold  6 pred  6 | parent F1 0.33 sub F1 0.33 | leak-excluded 0 | tok 55295/6494
+ZipJar a little bit unexpected attack ch | gold  3 pred  5 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 48728/5442
+eSentire Threat Intelligence Malware Ana | gold 25 pred 19 | parent F1 0.56 sub F1 0.50 | leak-excluded 0 | tok 78390/19345
+ LockBit Ransomware 20 Resurfaces        | gold  6 pred 15 | parent F1 0.60 sub F1 0.48 | leak-excluded 0 | tok 48684/7865
+
+s2 / C1 / TRAM: mean parent F1 0.499 | mean sub-technique F1 0.400 | tokens in/out 9137808/1550879
+parse failures: 0 | cut-off calls: 0
+W1108 16:43:46.137000 26220 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6113.47it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+3CXDesktopApp Backdoored in a Suspected  | gold  8 pred 10 flagged  1 | parent F1 0.56 sub F1 0.44 | leak-excluded 0 | tok 63836/13973
+A lookback under the TA410 umbrella Its  | gold 31 pred 33 flagged  1 | parent F1 0.56 sub F1 0.53 | leak-excluded 0 | tok 120436/28274
+AA20258A Chinese Ministry of State Secur | gold 10 pred 17 flagged  1 | parent F1 0.38 sub F1 0.30 | leak-excluded 0 | tok 68763/20450
+AA20336A Advanced Persistent Threat Acto | gold  2 pred 58 flagged  3 | parent F1 0.06 sub F1 0.03 | leak-excluded 0 | tok 71667/29678
+AA21076A TrickBot Malware                | gold 22 pred 31 flagged  4 | parent F1 0.77 sub F1 0.64 | leak-excluded 0 | tok 72321/22015
+AA21200A Tactics Techniques and Procedur | gold 10 pred 19 flagged  3 | parent F1 0.52 sub F1 0.41 | leak-excluded 0 | tok 93873/15616
+AA21200B Chinese StateSponsored Cyber Op | gold 23 pred 37 flagged  1 | parent F1 0.65 sub F1 0.50 | leak-excluded 0 | tok 113469/31499
+AA22320A Iranian GovernmentSponsored APT | gold 10 pred 16 flagged  2 | parent F1 0.72 sub F1 0.54 | leak-excluded 0 | tok 70662/12108
+Abusing cloud services to fly under the  | gold  1 pred 30 flagged  1 | parent F1 0.08 sub F1 0.06 | leak-excluded 51 | tok 94301/28954
+Akira Ransomware is bringin 1988 back    | gold 12 pred 17 flagged  0 | parent F1 0.55 sub F1 0.55 | leak-excluded 0 | tok 68098/12950
+Analysis on recent wiper attacks example | gold  7 pred 10 flagged  1 | parent F1 0.24 sub F1 0.24 | leak-excluded 0 | tok 63085/12932
+Analyzing Solorigate the compromised DLL | gold 14 pred 25 flagged  1 | parent F1 0.42 sub F1 0.41 | leak-excluded 13 | tok 80232/21242
+Attackers use domain fronting technique  | gold  6 pred 12 flagged  0 | parent F1 0.56 sub F1 0.44 | leak-excluded 0 | tok 61396/11475
+Babadeda Crypter targeting crypto NFT an | gold  7 pred 12 flagged  0 | parent F1 0.67 sub F1 0.42 | leak-excluded 0 | tok 82208/13422
+Banking Trojan Techniques How Financiall | gold  8 pred  3 flagged  2 | parent F1 0.20 sub F1 0.00 | leak-excluded 0 | tok 60467/8284
+BazarLoader Mocks Researchers in Decembe | gold  7 pred 14 flagged  0 | parent F1 0.48 sub F1 0.48 | leak-excluded 0 | tok 59723/13975
+BeeWare of Trigona An Emerging Ransomwar | gold 12 pred 22 flagged  1 | parent F1 0.69 sub F1 0.65 | leak-excluded 0 | tok 87279/15900
+BlueNoroff introduces new methods bypass | gold 13 pred 19 flagged  0 | parent F1 0.52 sub F1 0.37 | leak-excluded 19 | tok 69489/18258
+BumbleBee Roasts Its Way to Domain Admin | gold 25 pred 20 flagged  0 | parent F1 0.60 sub F1 0.40 | leak-excluded 0 | tok 101966/19666
+Bypassing Intel CET with Counterfeit Obj | gold  2 pred  2 flagged  0 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 63139/3977
+CISA Red Team Shares Key Findings to Imp | gold 17 pred 32 flagged  6 | parent F1 0.43 sub F1 0.29 | leak-excluded 0 | tok 108025/35645
+Can You See It Now An Emerging LockBit C | gold  9 pred 11 flagged  2 | parent F1 0.67 sub F1 0.50 | leak-excluded 0 | tok 55895/12296
+Carbon Blacks TrueBot Detection          | gold  7 pred  8 flagged  0 | parent F1 0.67 sub F1 0.53 | leak-excluded 0 | tok 47283/9063
+CatB Ransomware  File Locker Sharpens It | gold  1 pred  6 flagged  0 | parent F1 0.00 sub F1 0.00 | leak-excluded 0 | tok 50680/6689
+Chinese Threat Actor Used Modified Cobal | gold 15 pred 18 flagged  2 | parent F1 0.50 sub F1 0.42 | leak-excluded 0 | tok 74298/20499
+Cobalt Strike a Defenders Guide  Part 2  | gold  6 pred  7 flagged  0 | parent F1 0.36 sub F1 0.00 | leak-excluded 0 | tok 68414/10044
+Conti Ransomware                         | gold 14 pred 22 flagged  0 | parent F1 0.51 sub F1 0.44 | leak-excluded 0 | tok 80663/22700
+Conti Team One Splinter Group Resurfaces | gold  7 pred 12 flagged  0 | parent F1 0.42 sub F1 0.32 | leak-excluded 0 | tok 58109/9775
+CrowdStrike Uncovers I2Pminer MacOS Mine | gold 10 pred  7 flagged  2 | parent F1 0.59 sub F1 0.35 | leak-excluded 0 | tok 75277/10357
+Dark Web Profile MuddyWater APT Group    | gold  7 pred 22 flagged  1 | parent F1 0.30 sub F1 0.21 | leak-excluded 0 | tok 65981/18674
+Dead or Alive An Emotet Story            | gold 14 pred 21 flagged  0 | parent F1 0.57 sub F1 0.51 | leak-excluded 0 | tok 97189/18147
+Defending Users NAS Devices From Evolvin | gold  5 pred  2 flagged  0 | parent F1 0.29 sub F1 0.29 | leak-excluded 0 | tok 44390/3584
+Deja Vu All Over Again Tax Scammers at L | gold 10 pred 16 flagged  0 | parent F1 0.48 sub F1 0.38 | leak-excluded 0 | tok 65558/17459
+Detecting Credential Stealing Attacks Th | gold  8 pred 11 flagged  1 | parent F1 0.15 sub F1 0.11 | leak-excluded 0 | tok 78624/13708
+Dissecting One of APT29s Fileless WMI an | gold  6 pred 12 flagged  0 | parent F1 0.44 sub F1 0.33 | leak-excluded 0 | tok 52516/11119
+Do Not Cross The RedLine Stealer Detecti | gold 14 pred 16 flagged  0 | parent F1 0.53 sub F1 0.53 | leak-excluded 17 | tok 62807/15454
+Early Bird Catches the Wormhole Observat | gold 14 pred 21 flagged  2 | parent F1 0.44 sub F1 0.29 | leak-excluded 31 | tok 94938/21164
+Earth Pretas Cyberespionage Campaign Hit | gold  3 pred  5 flagged  0 | parent F1 0.25 sub F1 0.25 | leak-excluded 0 | tok 52810/7263
+Earth Zhulong Familiar Patterns Target S | gold 14 pred 19 flagged  1 | parent F1 0.67 sub F1 0.42 | leak-excluded 0 | tok 61928/18092
+Emotet Strikes Again  LNK File Leads to  | gold 24 pred 27 flagged  0 | parent F1 0.58 sub F1 0.51 | leak-excluded 0 | tok 106371/18827
+Enigma Stealer Targets Cryptocurrency In | gold 24 pred 22 flagged  1 | parent F1 0.53 sub F1 0.43 | leak-excluded 0 | tok 75900/16657
+Evasive NoEscape Ransomware Uses Reflect | gold  9 pred 10 flagged  0 | parent F1 0.53 sub F1 0.53 | leak-excluded 0 | tok 64794/9740
+EvilExtractor  AllinOne Stealer          | gold 12 pred 18 flagged  1 | parent F1 0.55 sub F1 0.40 | leak-excluded 0 | tok 56801/15871
+ExConti and FIN7 Actors Collaborate with | gold 15 pred 13 flagged  0 | parent F1 0.64 sub F1 0.50 | leak-excluded 0 | tok 74916/13592
+Fantasy  a new Agrius wiper deployed thr | gold 14 pred 17 flagged  0 | parent F1 0.43 sub F1 0.32 | leak-excluded 0 | tok 70362/16901
+Fat Cats                                 | gold 27 pred 39 flagged  1 | parent F1 0.61 sub F1 0.55 | leak-excluded 0 | tok 61806/23233
+FedEx Phishing Campaign Abusing TrustedF | gold  1 pred  5 flagged  1 | parent F1 0.33 sub F1 0.00 | leak-excluded 0 | tok 48216/7960
+FinSpy unseen findings                   | gold 27 pred 26 flagged  1 | parent F1 0.52 sub F1 0.45 | leak-excluded 0 | tok 95716/23603
+Fork in the Ice The New Era of IcedID    | gold  9 pred 11 flagged  0 | parent F1 0.84 sub F1 0.80 | leak-excluded 0 | tok 71670/12324
+German users targeted with Gootkit banke | gold  8 pred 12 flagged  0 | parent F1 0.56 sub F1 0.40 | leak-excluded 0 | tok 54435/11981
+GoBruteforcer GolangBased Botnet Activel | gold  2 pred  8 flagged  0 | parent F1 0.40 sub F1 0.00 | leak-excluded 0 | tok 54783/9883
+Gotta Catch Em All  Understanding the Ne | gold 14 pred 17 flagged  2 | parent F1 0.53 sub F1 0.52 | leak-excluded 0 | tok 54262/14898
+GuLoader Demystified Unraveling its Vect | gold  4 pred  6 flagged  1 | parent F1 0.60 sub F1 0.40 | leak-excluded 0 | tok 53946/9163
+GuLoader VBScript Variant Returns with P | gold 10 pred 12 flagged  0 | parent F1 0.67 sub F1 0.45 | leak-excluded 0 | tok 54149/11415
+Hafniuminspired cyberattacks neutralized | gold  4 pred  8 flagged  1 | parent F1 0.50 sub F1 0.33 | leak-excluded 0 | tok 55525/10737
+Hancitor Infection Chain Analysis An Exa | gold 16 pred 14 flagged  0 | parent F1 0.79 sub F1 0.67 | leak-excluded 0 | tok 60046/10898
+Higaisa or Winnti APT41 backdoors old an | gold 25 pred 34 flagged  1 | parent F1 0.61 sub F1 0.37 | leak-excluded 0 | tok 151983/26890
+Horabot campaign targeted businesses for | gold 13 pred 12 flagged  1 | parent F1 0.32 sub F1 0.32 | leak-excluded 0 | tok 49100/11835
+How to Detect Cobalt Strike              | gold 14 pred 16 flagged  0 | parent F1 0.53 sub F1 0.47 | leak-excluded 0 | tok 58230/14611
+Hungry for data ModPipe backdoor hits PO | gold 20 pred 14 flagged  0 | parent F1 0.65 sub F1 0.59 | leak-excluded 0 | tok 72581/12425
+ITG10 Likely Targeting South Korean Enti | gold  7 pred 10 flagged  0 | parent F1 0.75 sub F1 0.59 | leak-excluded 0 | tok 62071/10805
+In the footsteps of the Fancy Bear Power | gold 10 pred 16 flagged  1 | parent F1 0.54 sub F1 0.46 | leak-excluded 0 | tok 66173/13836
+Increasing The Sting of HIVE Ransomware  | gold 11 pred 20 flagged  0 | parent F1 0.52 sub F1 0.45 | leak-excluded 0 | tok 65823/19535
+Inside the Mind of a Cyber Attacker from | gold 10 pred 13 flagged  2 | parent F1 0.52 sub F1 0.35 | leak-excluded 0 | tok 72010/16401
+Investigation with a twist an accidental | gold 25 pred 15 flagged  0 | parent F1 0.35 sub F1 0.25 | leak-excluded 0 | tok 69041/15631
+Iranian GovernmentSponsored APT Actors C | gold 11 pred 15 flagged  1 | parent F1 0.72 sub F1 0.62 | leak-excluded 0 | tok 72156/15276
+Iron Tigers SysUpdate Reappears Adds Lin | gold 21 pred 15 flagged  2 | parent F1 0.51 sub F1 0.44 | leak-excluded 0 | tok 66607/15550
+IronNetInjector Turlas New Malware Loadi | gold  8 pred  8 flagged  1 | parent F1 0.75 sub F1 0.62 | leak-excluded 0 | tok 62928/8355
+Just Because Its Old Doesnt Mean You Thr | gold  4 pred  7 flagged  0 | parent F1 0.80 sub F1 0.55 | leak-excluded 0 | tok 57401/7679
+Kimsuky Strikes Again  New Social Engine | gold  4 pred  8 flagged  0 | parent F1 0.18 sub F1 0.17 | leak-excluded 0 | tok 51131/9831
+LAPSUS Recent techniques tactics and pro | gold  6 pred 17 flagged  0 | parent F1 0.27 sub F1 0.17 | leak-excluded 12 | tok 51078/14553
+Latin American Governments Targeted By R | gold  5 pred 12 flagged  1 | parent F1 0.35 sub F1 0.35 | leak-excluded 0 | tok 59009/11095
+Linux malware strengthens links between  | gold  4 pred 17 flagged  1 | parent F1 0.30 sub F1 0.19 | leak-excluded 0 | tok 76412/15349
+LockBit 20 How This RaaS Operates and Ho | gold 17 pred 22 flagged  2 | parent F1 0.67 sub F1 0.46 | leak-excluded 0 | tok 78965/20613
+MERCURY and DEV1084 Destructive attack o | gold  8 pred 20 flagged  1 | parent F1 0.37 sub F1 0.21 | leak-excluded 0 | tok 74326/15477
+Malicious ISO File Leads to Domain Wide  | gold 29 pred 30 flagged  2 | parent F1 0.64 sub F1 0.54 | leak-excluded 0 | tok 118685/25994
+Malicious OAuth applications used to com | gold  1 pred  8 flagged  0 | parent F1 0.22 sub F1 0.00 | leak-excluded 0 | tok 60096/9578
+Malware Analysis LummaC2 Stealer         | gold 10 pred 12 flagged  0 | parent F1 0.64 sub F1 0.64 | leak-excluded 0 | tok 53736/9173
+Malware Disguised as Document from Ukrai | gold 13 pred 14 flagged  1 | parent F1 0.46 sub F1 0.30 | leak-excluded 0 | tok 68763/18105
+Malware Reverse Engineering for Beginner | gold  4 pred  3 flagged  0 | parent F1 0.57 sub F1 0.29 | leak-excluded 0 | tok 55727/4741
+Malware Spotlight Camaro Dragons TinyNot | gold 11 pred 10 flagged  0 | parent F1 0.38 sub F1 0.29 | leak-excluded 0 | tok 59585/11974
+McAfee Defenders Blog NetWalker          | gold  5 pred 22 flagged  0 | parent F1 0.38 sub F1 0.37 | leak-excluded 0 | tok 70686/14801
+Microsoft research uncovers new Zerobot  | gold 11 pred  8 flagged  0 | parent F1 0.33 sub F1 0.32 | leak-excluded 0 | tok 66262/13205
+MoonBounce the dark side of UEFI firmwar | gold 19 pred 19 flagged  0 | parent F1 0.49 sub F1 0.47 | leak-excluded 0 | tok 81325/21510
+Nationstate threat actor Mint Sandstorm  | gold  9 pred 11 flagged  1 | parent F1 0.40 sub F1 0.20 | leak-excluded 0 | tok 72756/11011
+Nefilim Ransomware                       | gold 11 pred 20 flagged  1 | parent F1 0.45 sub F1 0.32 | leak-excluded 0 | tok 60976/17025
+New Horabot campaign targets the America | gold 25 pred 29 flagged  0 | parent F1 0.58 sub F1 0.44 | leak-excluded 0 | tok 69845/24265
+New IcedID variants shift from bank frau | gold  4 pred  5 flagged  0 | parent F1 0.67 sub F1 0.67 | leak-excluded 0 | tok 46307/7106
+New RapperBot Campaign  We Know What You | gold  4 pred  4 flagged  0 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 52797/6421
+Not just an infostealer Gopuram backdoor | gold 11 pred 13 flagged  0 | parent F1 0.58 sub F1 0.58 | leak-excluded 0 | tok 52072/13050
+NotPetya Technical Analysis  A Triple Th | gold 17 pred 16 flagged  1 | parent F1 0.31 sub F1 0.30 | leak-excluded 0 | tok 69420/15780
+OpenSource Gh0st RAT Still Haunting Inbo | gold  2 pred  6 flagged  0 | parent F1 0.25 sub F1 0.25 | leak-excluded 0 | tok 53307/6772
+Operation CMDStealer Financially Motivat | gold 11 pred 11 flagged  0 | parent F1 0.57 sub F1 0.55 | leak-excluded 0 | tok 58754/11444
+Operation Harvest A Deep Dive into a Lon | gold 27 pred 29 flagged  2 | parent F1 0.58 sub F1 0.57 | leak-excluded 0 | tok 82469/23707
+Operation Spalax Targeted malware attack | gold 30 pred 35 flagged  3 | parent F1 0.66 sub F1 0.55 | leak-excluded 17 | tok 76442/20830
+Operation Tainted Love  Chinese APTs Tar | gold 11 pred 16 flagged  1 | parent F1 0.44 sub F1 0.37 | leak-excluded 0 | tok 65754/18197
+Pack it Secretly Earth Pretas Updated St | gold 23 pred 23 flagged  0 | parent F1 0.55 sub F1 0.43 | leak-excluded 0 | tok 89243/20152
+Phishing Campaign Targets Chinese Nuclea | gold 11 pred 10 flagged  1 | parent F1 0.30 sub F1 0.19 | leak-excluded 0 | tok 56249/9498
+Prilex Brazilian PoS malware evolution   | gold 11 pred 10 flagged  1 | parent F1 0.38 sub F1 0.38 | leak-excluded 0 | tok 61147/15219
+Qakbot Returns to ISO Delivery For Now   | gold  7 pred 10 flagged  0 | parent F1 0.88 sub F1 0.71 | leak-excluded 0 | tok 47894/7568
+Ransom Cartel Ransomware A Possible Conn | gold 20 pred 30 flagged  1 | parent F1 0.52 sub F1 0.40 | leak-excluded 0 | tok 81912/19435
+Recent TZW Campaigns Revealed As Part of | gold  2 pred 10 flagged  2 | parent F1 0.33 sub F1 0.17 | leak-excluded 0 | tok 53472/8591
+Revisiting the NSISbased crypter         | gold  5 pred  6 flagged  0 | parent F1 1.00 sub F1 0.73 | leak-excluded 0 | tok 55797/7091
+Rorschach  A New Sophisticated and Fast  | gold 11 pred 13 flagged  0 | parent F1 0.75 sub F1 0.67 | leak-excluded 0 | tok 71260/12139
+SOC Team Essentials  How to Investigate  | gold  4 pred  7 flagged  1 | parent F1 0.55 sub F1 0.55 | leak-excluded 0 | tok 49103/8346
+SYS01 Stealer Will Steal Your Facebook I | gold 11 pred 15 flagged  0 | parent F1 0.58 sub F1 0.54 | leak-excluded 0 | tok 60742/14051
+SeroXen RAT for sale                     | gold 16 pred 17 flagged  0 | parent F1 0.61 sub F1 0.48 | leak-excluded 0 | tok 64328/16394
+SharpPanda APT Campaign Expands its Arse | gold 17 pred 19 flagged  1 | parent F1 0.56 sub F1 0.56 | leak-excluded 0 | tok 59105/14992
+Smoking Out a DARKSIDE Affiliates Supply | gold 16 pred 21 flagged  1 | parent F1 0.72 sub F1 0.54 | leak-excluded 0 | tok 79389/19136
+Spike in LokiBot Activity During Final W | gold  1 pred 13 flagged  0 | parent F1 0.00 sub F1 0.00 | leak-excluded 0 | tok 55690/10993
+Stolen certificates in two waves of rans | gold  5 pred  8 flagged  1 | parent F1 0.31 sub F1 0.31 | leak-excluded 0 | tok 56730/9282
+StopRansomware Hive Ransomware           | gold  7 pred  9 flagged  0 | parent F1 0.38 sub F1 0.25 | leak-excluded 0 | tok 67583/8391
+StopRansomware Royal Ransomware          | gold 11 pred 16 flagged  2 | parent F1 0.67 sub F1 0.52 | leak-excluded 2 | tok 51832/17448
+Supply Chain Risk from Gigabyte App Cent | gold  7 pred  4 flagged  1 | parent F1 0.18 sub F1 0.18 | leak-excluded 0 | tok 51277/7489
+Tailoring Sandbox Techniques to Hidden T | gold  7 pred  3 flagged  0 | parent F1 0.40 sub F1 0.20 | leak-excluded 0 | tok 53264/5526
+Take a NetWalk on the Wild Side          | gold 11 pred 21 flagged  1 | parent F1 0.50 sub F1 0.37 | leak-excluded 0 | tok 77623/17329
+Tax firms targeted by precision malware  | gold  7 pred 13 flagged  0 | parent F1 0.63 sub F1 0.40 | leak-excluded 0 | tok 55880/12649
+Technical Analysis Black Basta Malware O | gold 19 pred 24 flagged  0 | parent F1 0.57 sub F1 0.51 | leak-excluded 0 | tok 95542/20977
+The LockBit ransomware kinda comes for m | gold  6 pred  6 flagged  0 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 67857/7395
+The Rising Trend of OneNote Documents fo | gold  9 pred 12 flagged  0 | parent F1 0.89 sub F1 0.67 | leak-excluded 0 | tok 56867/8881
+These arent the apps youre looking for f | gold 15 pred 15 flagged  1 | parent F1 0.73 sub F1 0.67 | leak-excluded 0 | tok 64940/13933
+Threat Actors Use MSBuild to Deliver RAT | gold 13 pred 15 flagged  1 | parent F1 0.57 sub F1 0.50 | leak-excluded 0 | tok 58770/12150
+Threat Advisory 3CX Softphone Supply Cha | gold  5 pred  9 flagged  0 | parent F1 0.57 sub F1 0.57 | leak-excluded 0 | tok 48986/8723
+Threat Assessment Black Basta Ransomware | gold 16 pred 25 flagged  1 | parent F1 0.55 sub F1 0.49 | leak-excluded 7 | tok 74375/19973
+Threat Assessment BlackCat Ransomware    | gold  6 pred 11 flagged  0 | parent F1 0.35 sub F1 0.24 | leak-excluded 0 | tok 62581/10795
+Threat actors strive to cause Tax Day he | gold  2 pred  7 flagged  0 | parent F1 0.25 sub F1 0.22 | leak-excluded 0 | tok 47419/8084
+Too Log Didnt Read  Unknown Actor Using  | gold  9 pred  8 flagged  0 | parent F1 0.59 sub F1 0.35 | leak-excluded 0 | tok 62960/10646
+Tracking Traces of Malware Disguised as  | gold  9 pred  7 flagged  0 | parent F1 0.63 sub F1 0.50 | leak-excluded 0 | tok 47613/6657
+Transparent Tribe APT36  PakistanAligned | gold  6 pred  8 flagged  2 | parent F1 0.57 sub F1 0.57 | leak-excluded 0 | tok 55354/17501
+UNC215 Spotlight on a Chinese Espionage  | gold 15 pred 19 flagged  0 | parent F1 0.55 sub F1 0.47 | leak-excluded 0 | tok 70701/15950
+Uncommon infection methodspart 2         | gold  6 pred 10 flagged  0 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 47675/10194
+Understanding DNS attacks Identifying an | gold  5 pred  6 flagged  1 | parent F1 0.18 sub F1 0.00 | leak-excluded 0 | tok 53523/12215
+Unwrapping Ursnifs Gifts  The DFIR Repor | gold 23 pred 26 flagged  2 | parent F1 0.61 sub F1 0.53 | leak-excluded 0 | tok 89232/23819
+Update 2 3CX users under DLLsideloading  | gold  6 pred  8 flagged  1 | parent F1 0.43 sub F1 0.14 | leak-excluded 0 | tok 62290/11296
+Updated New Evidence Emerges to Suggest  | gold  1 pred  2 flagged  1 | parent F1 0.00 sub F1 0.00 | leak-excluded 0 | tok 70967/5152
+Vice Society Profiling a Persistent Thre | gold 20 pred 28 flagged  1 | parent F1 0.71 sub F1 0.54 | leak-excluded 0 | tok 75016/19641
+Vice Society leverages PrintNightmare in | gold 16 pred 19 flagged  0 | parent F1 0.71 sub F1 0.57 | leak-excluded 0 | tok 64018/19740
+ViperSoftX Updates Encryption Steals Dat | gold  7 pred 13 flagged  1 | parent F1 0.40 sub F1 0.30 | leak-excluded 0 | tok 58368/12134
+Vulnerability in Essential Addons for El | gold  4 pred  8 flagged  1 | parent F1 0.33 sub F1 0.33 | leak-excluded 0 | tok 65356/11325
+WTB Adwind Trojan Circumvents Antivirus  | gold  9 pred 18 flagged  1 | parent F1 0.40 sub F1 0.30 | leak-excluded 0 | tok 58488/19309
+WTB Remote Mac Exploitation Via Custom U | gold  9 pred 12 flagged  1 | parent F1 0.50 sub F1 0.50 | leak-excluded 0 | tok 56154/15602
+Warning New attack campaign utilized a n | gold 13 pred 14 flagged  0 | parent F1 0.52 sub F1 0.44 | leak-excluded 0 | tok 62672/15089
+When byte code bites Who checks the cont | gold  7 pred  7 flagged  1 | parent F1 0.71 sub F1 0.71 | leak-excluded 0 | tok 58099/9266
+Whos swimming in South Korean waters Mee | gold 19 pred 25 flagged  0 | parent F1 0.67 sub F1 0.55 | leak-excluded 0 | tok 69804/15550
+Xollam the Latest Face of TargetCompany  | gold  9 pred  9 flagged  0 | parent F1 0.56 sub F1 0.44 | leak-excluded 0 | tok 51981/9483
+ZeroDay Vulnerability in MOVEit Transfer | gold  6 pred  6 flagged  0 | parent F1 0.33 sub F1 0.33 | leak-excluded 0 | tok 57742/8209
+ZipJar a little bit unexpected attack ch | gold  3 pred  4 flagged  1 | parent F1 0.57 sub F1 0.57 | leak-excluded 0 | tok 50734/7000
+eSentire Threat Intelligence Malware Ana | gold 25 pred 19 flagged  0 | parent F1 0.56 sub F1 0.50 | leak-excluded 0 | tok 86588/23870
+ LockBit Ransomware 20 Resurfaces        | gold  6 pred 14 flagged  1 | parent F1 0.63 sub F1 0.50 | leak-excluded 0 | tok 55391/12542
+
+s3 / C1 / TRAM: mean parent F1 0.502 | mean sub-technique F1 0.403 | tokens in/out 9995865/2139319
+parse failures: 0 | cut-off calls: 0
+TRAM full COMPLETE
