@@ -1,0 +1,8 @@
+Outcome,AnnoCTR test,TRAM,Rule
+"P1 no harm, strict policy (C1)",-0.022 (95% CI -0.042 to -0.005): NOT met,+0.004 (95% CI -0.000 to +0.008): met,lower CI bound above -0.03
+"P1 no harm, lenient policy (C1)",-0.008 (95% CI -0.019 to +0.001): met,+0.001 (95% CI -0.001 to +0.002): met,lower CI bound above -0.03
+"Exploratory: P1 strict, in-vocabulary scoring",not applicable,-0.004 (95% CI -0.008 to -0.000),post hoc
+"P2 unsupported mappings in C2, System 2 to System 3 strict",54.4% to 0.0%,44.3% to 0.0%,descriptive
+P2 stripped techniques flagged by System 3 (C2),204/204 (100%),125/125 (100%),descriptive
+P3 strong conflicts detected (C3S),199/207 (96%),135/146 (92%),descriptive
+P3 false alarms: contested share of drafted techniques (C1),31/855 (4%),84/2166 (4%),descriptive

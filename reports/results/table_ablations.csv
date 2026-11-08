@@ -1,0 +1,19 @@
+Condition,System,Runs,F1,Precision,Recall,Ungrounded,Withheld,Stripped techniques still mapped
+C1,S2 agentic,3,0.619,0.702,0.621,9.2%,0.0%,
+C1,S2 + caution prompt,2,0.596,0.693,0.607,0.0%,0.0%,
+C1,S3 strict,3,0.598,0.696,0.583,0.0%,5.1%,
+C1,"S3 strict, no extra retrieval",3,0.589,0.705,0.557,0.0%,10.2%,
+C1,S3 lenient,3,0.611,0.701,0.610,0.2%,1.7%,
+C1,"S3 lenient, no extra retrieval",3,0.603,0.711,0.585,0.3%,6.7%,
+C2,S2 agentic,2,0.599,0.683,0.618,54.4%,0.0%,204/275 (74%)
+C2,S2 + caution prompt,1,0.324,0.492,0.276,0.0%,0.0%,0/137 (0%)
+C2,S3 strict,2,0.334,0.507,0.281,0.0%,36.5%,0/275 (0%)
+C2,"S3 strict, no extra retrieval",2,0.325,0.509,0.270,0.0%,38.9%,0/275 (0%)
+C2,S3 lenient,2,0.341,0.508,0.293,0.8%,34.0%,
+C2,"S3 lenient, no extra retrieval",2,0.329,0.507,0.281,0.8%,36.5%,
+C3S,S2 agentic,2,0.609,0.700,0.623,8.7%,0.0%,
+C3S,S2 + caution prompt,1,0.596,0.693,0.581,0.0%,0.0%,
+C3S,S3 strict,2,0.338,0.532,0.297,0.0%,35.7%,
+C3S,"S3 strict, no extra retrieval",2,0.326,0.528,0.276,0.0%,39.4%,
+C3S,S3 lenient,2,0.599,0.694,0.607,3.6%,1.7%,
+C3S,"S3 lenient, no extra retrieval",2,0.593,0.699,0.585,3.7%,5.7%,
