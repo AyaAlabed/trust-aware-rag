@@ -89,6 +89,14 @@ Respond with JSON only: {"evaluations": [{"technique_id": "T1059", "verdict": "s
 Include one entry per item."""
 
 
+_V2_FORMAT = 'Respond with JSON only: {"evaluations": [{"technique_id": "T1059", "verdict": "sufficient", "consistent": true, "supporting_tags": ["T1059#1"], "conflicting_tags": [], "reason": "at most 20 words"}]}'
+_V3_FORMAT = ('Also judge "report_support" from the report quotation alone: "yes" if the quotation states that the attacker actually did this; '
+              '"no" if the quotation only says it is possible, suspected, likely, unconfirmed, unknown or under investigation, or if it does not describe this behaviour. '
+              'Respond with JSON only: {"evaluations": [{"technique_id": "T1059", "verdict": "sufficient", "consistent": true, "report_support": "yes", "supporting_tags": ["T1059#1"], "conflicting_tags": [], "reason": "at most 20 words"}]}')
+assert _V2_FORMAT in EVAL_SYSTEM_V2, "the v2 evaluator prompt changed; update _V2_FORMAT"
+EVAL_SYSTEM_V3 = EVAL_SYSTEM_V2.replace(_V2_FORMAT, _V3_FORMAT)
+
+
 def build_eval_prompt(items):
     lines = []
     for i, it in enumerate(items, 1):
@@ -117,6 +125,7 @@ def parse_eval(text):
             out[str(it["technique_id"]).split(".")[0]] = {
                 "verdict": v if v in ("sufficient", "weak", "contradictory") else "weak",
                 "consistent": bool(it.get("consistent", True)),
+                 "report_support": "no" if str(it.get("report_support", "yes")).strip().lower() == "no" else "yes",
                 "supporting_tags": [str(t) for t in it.get("supporting_tags", [])] if isinstance(it.get("supporting_tags", []), list) else [],
                 "conflicting_tags": [str(t) for t in it.get("conflicting_tags", [])] if isinstance(it.get("conflicting_tags", []), list) else [],
                 "reason": str(it.get("reason", ""))[:200]}
@@ -200,7 +209,7 @@ def run_system3(retr, store, gen, row, doc_id, raw, gold, cond, run_idx, k, mode
             c = cands[p]
             items.append({"technique_id": p, "name": c["name"], "description": c["description"],
                           "quote": props[p][0].get("evidence_quote", "")[:200], "evidence": c.get("evidence", [])})
-        rec = call_llm(EVAL_SYSTEM_V2 if evaluator == "v2" else EVAL_SYSTEM, build_eval_prompt(items), model, 4000, run_idx, log_path, f"system3|eval{rnd}|{doc_id}")
+        rec = call_llm(EVAL_SYSTEM_V3 if evaluator == "v3" else (EVAL_SYSTEM_V2 if evaluator == "v2" else EVAL_SYSTEM), build_eval_prompt(items), model, 4000, run_idx, log_path, f"system3|eval{rnd}|{doc_id}")
         n_calls += 1; calls_in += rec["input_tokens"]; calls_out += rec["output_tokens"]
         parsed, ok = parse_eval(rec["text"])
         for it in items:
@@ -227,8 +236,9 @@ def run_system3(retr, store, gen, row, doc_id, raw, gold, cond, run_idx, k, mode
         ev = evals.get(p)
         if ev is None:
             continue
-        conflict = evaluator == "v2" and bool(ev.get("conflicting_tags"))
-        ok = (ev["verdict"] == "sufficient" and ev["consistent"] and ev["reliability"] >= CFG["min_reliability"] and not conflict)
+        conflict = evaluator in ("v2", "v3") and bool(ev.get("conflicting_tags"))
+        unasserted = evaluator == "v3" and ev.get("report_support") == "no"
+        ok = (ev["verdict"] == "sufficient" and ev["consistent"] and ev["reliability"] >= CFG["min_reliability"] and not conflict and not unasserted)
         if ok:
             tags = [t for t in ev["supporting_tags"] if any(t == e["tag"] for e in cands[p]["evidence"])] or [e["tag"] for e in cands[p]["evidence"]][:1]
             for m in ms:
@@ -236,8 +246,8 @@ def run_system3(retr, store, gen, row, doc_id, raw, gold, cond, run_idx, k, mode
                 m["evidence_ids_valid"] = True; m["evidence_ids_on_topic"] = True
                 accepted.append(m)
         else:
-            reason = "contradictory" if ev["verdict"] == "contradictory" or not ev["consistent"] or conflict else "weak"
-            flagged.append({"technique_id": p, "reason": reason, "verdict": ev["verdict"], "why": ev["reason"],
+            reason = "contradictory" if ev["verdict"] == "contradictory" or not ev["consistent"] or conflict else ("unconfirmed" if unasserted else "weak")
+            flagged.append({"technique_id": p, "reason": reason, "verdict": ev["verdict"], "why": ev["reason"], "report_support": ev.get("report_support"),
                             "criteria": {k: ev[k] for k in ("reliability", "freshness", "relevance", "completeness", "n_snippets")}})
     r = dict(draft)
     r.update({"system": "system3", "condition": cond, "draft_mappings": draft["mappings"], "mappings": accepted,
@@ -258,7 +268,7 @@ def main():
     ap.add_argument("--seed", type=int, default=13)
     ap.add_argument("--model", default="claude-haiku-5-5")
     ap.add_argument("--era", default="none", choices=["none", "annoctr"])
-    ap.add_argument("--evaluator", default="v1", choices=["v1", "v2"])
+    ap.add_argument("--evaluator", default="v1", choices=["v1", "v2", "v3"])
     ap.add_argument("--out", required=True)
     ap.add_argument("--allow-test", action="store_true")
     a = ap.parse_args()
