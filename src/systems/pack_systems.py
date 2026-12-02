@@ -47,7 +47,7 @@ def build_pack_prompt(report_text, cands):
             "\n\nREPORT:\n" + report_text)
 
 
-def _parse_v2_strict(text):
+def parse_v2(text):
     """Return (mappings, parse_ok). Keeps evidence_ids. Never raises."""
     m = re.search(r"\{.*\}", text, re.DOTALL)
     if not m:
@@ -71,25 +71,6 @@ def _parse_v2_strict(text):
                     "evidence_quote": str(it.get("evidence_quote", "")),
                     "evidence_ids": ev, "confidence": conf})
     return out, True
-
-
-_LENIENT_ITEM = re.compile(r'\{\s*"technique_id"\s*:\s*"(?P<tid>[^"]+)"\s*,\s*"evidence_quote"\s*:\s*"(?P<q>.*?)"\s*,\s*"evidence_ids"\s*:\s*\[(?P<ids>[^\]]*)\]\s*,\s*"confidence"\s*:\s*(?P<c>[0-9.]+)\s*\}', re.DOTALL)
-
-
-def parse_v2(text):
-    """Strict reading first (unchanged). If the reply is not valid JSON, recover the mappings with a tolerant reader."""
-    out, ok = _parse_v2_strict(text)
-    if ok:
-        return out, ok
-    rec = []
-    for m in _LENIENT_ITEM.finditer(text):
-        try:
-            conf = min(1.0, max(0.0, float(m.group("c"))))
-        except ValueError:
-            conf = 0.0
-        rec.append({"technique_id": m.group("tid").strip(), "evidence_quote": m.group("q"),
-                    "evidence_ids": re.findall(r'"([^"]+)"', m.group("ids")), "confidence": conf})
-    return (rec, True) if rec else ([], False)
 
 
 def check_evidence_ids(mappings, cands):
